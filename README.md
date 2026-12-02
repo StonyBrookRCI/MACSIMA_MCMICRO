@@ -38,7 +38,7 @@ Processing MACSima data involves converting raw cyclic imaging data into a forma
   This specific implementation uses Cellpose for primary nuclei and cell segmentation. But other segmentation methods are available, and trained on different tissue types.
 
 > [!NOTE]
-> While a dedicated `nf-core/mcmicro` pipeline is currently under development, it is still incorporating modules that are already fully functional in the original framework. Therefore, this documentation utilizes the native MCMICRO Nextflow pipeline, as its outputs are fully validated and comprehensive. Once the official nf-core implementation reaches stable release and feature parity, we will update this workflow accordingly.
+> The legacy `labsyspharm/mcmicro` launcher is retained for workflows that depend on its additional modules. The new `4.mcmicro_nfcore.sh` launcher provides an opt-in path to the pinned `nf-core/mcmicro` 2.0.0 release, including background subtraction.
 
 ---
 
@@ -163,6 +163,32 @@ Once the data is staged, you can run the full MCMICRO pipeline. This script orch
 ```bash
 sbatch 2.mcmicro_macsima2mc.sh
 ```
+
+### 3. Running nf-core/mcmicro 2.0.0 with background subtraction
+
+The nf-core release uses different parameters from the legacy pipeline. After staging,
+run the new wrapper with either the staged sample directory or its `raw/` directory:
+
+```bash
+sbatch 4.mcmicro_nfcore.sh \
+  --input /path/to/sample/rack-01-well-A01-roi-001-exp-2/raw \
+  --outdir /path/to/sample/nfcore
+```
+
+The wrapper:
+
+- creates one lightweight symlink directory per cycle, as required by
+  `--input_cycle`;
+- converts the staging `markers.csv` into the nf-core markersheet, preserving
+  `exposure`, `background`, and `remove` for background subtraction. Repeated
+  legacy marker names are given cycle suffixes because nf-core requires global
+  marker-name uniqueness; and
+- writes both generated CSV files under `sample/nfcore_input/`.
+
+Background subtraction is enabled by default. Use `--no-backsub` to disable it,
+or `--prepare-only` to generate and inspect the input files without submitting
+Nextflow. The default configuration is `0.nvwulf.config`; override it with
+`--config`.
 
 ### A note on disk space
 

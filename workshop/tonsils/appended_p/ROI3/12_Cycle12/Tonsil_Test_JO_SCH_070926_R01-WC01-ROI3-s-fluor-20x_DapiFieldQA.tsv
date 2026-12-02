@@ -1,0 +1,5 @@
+Cycle	SubCycle	Field	Intensity	X	Y	xDelta	yDelta	Confidence	EmptyOverlap
+12	S	0	8048.55	5	0	5	0	0.460197	0
+12	S	1	8219.86	0	2517	0	-2	0.479564	0
+12	S	2	8860.77	3060	2518	1	-1	0.442729	0
+12	S	3	7641.58	3066	2	7	2	0.453135	0

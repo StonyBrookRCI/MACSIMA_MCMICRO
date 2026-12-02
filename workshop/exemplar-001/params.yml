@@ -1,0 +1,3 @@
+workflow:
+  start-at: registration
+  stop-at: downstream

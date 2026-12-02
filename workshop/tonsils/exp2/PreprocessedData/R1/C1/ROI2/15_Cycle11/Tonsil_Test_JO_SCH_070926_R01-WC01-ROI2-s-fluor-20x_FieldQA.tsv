@@ -1,0 +1,5 @@
+Cycle	SubCycle	Fluorochrome	Field	DistortionApplied	FlatfieldApplied	DenoiseApplied	BeforeIntensity	AfterIntensity	Before5thPerc	After5thPerc	Before95thPerc	After95thPerc	X	Y	Spillover
+11	S	DAPI	0	1	1	1	3543.64	3543.64	476.5	476.5	13114.5	13114.5	-108	-169	1|0|0|1
+11	B	DAPI	0	1	1	1	3735.32	3735.32	472.5	472.5	13808.5	13808.5	-112	-199	1|0|0|1
+11	S	PE	0	1	1	1	696.593	696.593	410.5	410.5	1265.5	1265.5	-108	-169	1|0|0|1
+11	B	PE	0	1	1	1	58.1314	58.1314	19.5	19.5	108.5	108.5	-112	-199	1|0|0|1

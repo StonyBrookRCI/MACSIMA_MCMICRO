@@ -1,0 +1,10 @@
+workflow:
+  start-at: registration
+  stop-at: downstream
+  background: true
+  segmentation-channel: 1
+  segmentation: unmicst
+options:
+  ashlar: --flip-y
+  unmicst: --scalingFactor 0.5
+  s3seg: --nucleiRegion bypass --segmentCytoplasm segmentCytoplasm --cytoMethod ring --cytoDilation 10

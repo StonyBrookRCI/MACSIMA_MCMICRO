@@ -1,0 +1,8 @@
+workflow:
+  start-at: registration #registration
+  stop-at: downstream
+  background: true
+  segmentation: cellpose
+options:
+  ashlar: --flip-y
+  cellpose: --pretrained_model tissuenet --chan 24 --chan2 1 --no_npy
