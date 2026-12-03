@@ -25,6 +25,7 @@ params.illumination_correction = true
 // --illumination_correction false (always)
 // nextflow run 3.staging.nf --preprocessed tonsils/exp1/PreprocessedData/R1/C1  --outdir tonsils_exp1p  -c 0.nvwulf.config --with-report report.html --with-timeline timeline.html  -resume --illumination_correction false
 // Preprocessed is already stitched and registered
+// The output directory contains samplesheet.csv for nf-core/mcmicro's --input_sample.
 
 process STAGING_RAWDATA {
     tag "${sample_id}"
@@ -280,12 +281,14 @@ process MAKE_SAMPLES_TSV {
 
     output:
     path '2.samples.tsv', emit: samples_tsv
+    path 'samplesheet.csv', emit: samplesheet
 
     script:
     """
     set -euo pipefail
 
     printf 'ArrayTaskID\\tSample\\n' > 2.samples.tsv
+    printf 'sample,image_directory\\n' > samplesheet.csv
     mapfile -t sample_paths < <(
         find -L . -mindepth 2 -maxdepth 2 -type d -name 'rack-*' -print | sort -V
     )
@@ -301,10 +304,16 @@ process MAKE_SAMPLES_TSV {
         sample_name="\${sample_path%%/*}"
         rack_path="\${sample_path#*/}"
         printf '%s\\t%s/%s/%s\\n' "\$task_id" "${output_root}" "\$sample_name" "\$rack_path" >> 2.samples.tsv
+
+        sample_id="\${sample_name#*_}"
+        image_directory="${output_root}/\${sample_name}/\${rack_path}/raw"
+        printf '%s,%s\\n' "\$sample_id" "\$image_directory" >> samplesheet.csv
+
         task_id=\$((task_id + 1))
     done
 
     cat 2.samples.tsv
+    cat samplesheet.csv
     """
 }
 

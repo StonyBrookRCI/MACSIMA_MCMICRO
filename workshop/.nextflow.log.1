@@ -1,90 +1,78 @@
-Dec-02 12:48:03.290 [main] DEBUG nextflow.cli.Launcher - $> nextflow run 3.staging.nf --rawdata tonsils/exp1/RawData/R1/C1 --outdir tonsils_exp1r -c 0.nvwulf.config --with-report report.html --with-timeline timeline.html -resume --illumination_correction false
-Dec-02 12:48:03.504 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 25.10.1
-Dec-02 12:48:03.570 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/lustre/nvwulf/home/agilgomez/.nextflow/plugins; core-plugins: nf-amazon@3.4.2,nf-azure@1.20.2,nf-cloudcache@0.5.0,nf-codecommit@0.5.0,nf-console@1.3.0,nf-google@1.23.3,nf-k8s@1.2.2,nf-tower@1.17.2,nf-wave@1.16.1
-Dec-02 12:48:03.585 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
-Dec-02 12:48:03.586 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
-Dec-02 12:48:03.587 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.12.0 in 'deployment' mode
-Dec-02 12:48:03.597 [main] DEBUG nextflow.util.RetryConfig - Missing nextflow session - using default retry config
-Dec-02 12:48:03.787 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
-Dec-02 12:48:03.858 [main] DEBUG nextflow.config.ConfigBuilder - User config file: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/workshop/0.nvwulf.config
-Dec-02 12:48:03.859 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/workshop/0.nvwulf.config
-Dec-02 12:48:03.875 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `standard`
-Dec-02 12:48:05.066 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
-Dec-02 12:48:05.067 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
-Dec-02 12:48:05.077 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /lustre/nvwulf/home/agilgomez/.nextflow/secrets/store.json
-Dec-02 12:48:05.079 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@1b5a1d85] - activable => nextflow.secret.LocalSecretsProvider@1b5a1d85
-Dec-02 12:48:05.081 [main] DEBUG nextflow.cli.CmdRun - Applied DSL=2 from script declaration
-Dec-02 12:48:05.166 [main] DEBUG nextflow.cli.CmdRun - Launching `3.staging.nf` [fervent_ptolemy] DSL2 - revision: 618925a80c
-Dec-02 12:48:05.263 [main] DEBUG nextflow.Session - Session UUID: 27f7e043-af40-46c6-a1d6-aa45289ce391
-Dec-02 12:48:05.263 [main] DEBUG nextflow.Session - Run name: fervent_ptolemy
-Dec-02 12:48:05.263 [main] DEBUG nextflow.Session - Executor pool size: 64
-Dec-02 12:48:05.268 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
-Dec-02 12:48:05.271 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=192; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
-Dec-02 12:48:05.284 [main] DEBUG nextflow.cli.CmdRun - 
+Dec-03 16:43:44.099 [main] DEBUG nextflow.cli.Launcher - $> nextflow run nf-core/mcmicro -r 2.0.0 -resume --input_cycle /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/3_ROI3/rack-01-well-C01-roi-003-exp-2/nfcore_input/samplesheet.csv --marker_sheet /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/3_ROI3/rack-01-well-C01-roi-003-exp-2/nfcore_input/markersheet.csv --outdir /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/3_ROI3/rack-01-well-C01-roi-003-exp-2/nfcore --backsub true --segmentation mccellpose --tma_dearray false -profile singularity -work-dir /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/3_ROI3/rack-01-well-C01-roi-003-exp-2/work_nfcore -c /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/0.nvwulf.config
+Dec-03 16:43:44.339 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 25.10.1
+Dec-03 16:43:44.380 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/lustre/nvwulf/home/agilgomez/.nextflow/plugins; core-plugins: nf-amazon@3.4.2,nf-azure@1.20.2,nf-cloudcache@0.5.0,nf-codecommit@0.5.0,nf-console@1.3.0,nf-google@1.23.3,nf-k8s@1.2.2,nf-tower@1.17.2,nf-wave@1.16.1
+Dec-03 16:43:44.411 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Dec-03 16:43:44.412 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Dec-03 16:43:44.416 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.12.0 in 'deployment' mode
+Dec-03 16:43:44.440 [main] DEBUG nextflow.util.RetryConfig - Missing nextflow session - using default retry config
+Dec-03 16:43:44.663 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Dec-03 16:43:44.678 [main] DEBUG nextflow.scm.ProviderConfig - Using SCM config path: /lustre/nvwulf/home/agilgomez/.nextflow/scm
+Dec-03 16:43:45.861 [main] DEBUG nextflow.scm.AssetManager - Git config: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/.git/config; branch: master; remote: origin; url: https://github.com/nf-core/mcmicro.git
+Dec-03 16:43:45.914 [main] DEBUG nextflow.scm.RepositoryFactory - Found Git repository result: [RepositoryFactory]
+Dec-03 16:43:45.931 [main] DEBUG nextflow.scm.AssetManager - Git config: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/.git/config; branch: master; remote: origin; url: https://github.com/nf-core/mcmicro.git
+Dec-03 16:43:46.472 [main] DEBUG nextflow.config.ConfigBuilder - Found config base: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/nextflow.config
+Dec-03 16:43:46.476 [main] DEBUG nextflow.config.ConfigBuilder - User config file: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/0.nvwulf.config
+Dec-03 16:43:46.477 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/nextflow.config
+Dec-03 16:43:46.478 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/0.nvwulf.config
+Dec-03 16:43:46.502 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `singularity`
+Dec-03 16:43:47.793 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `singularity`
+Dec-03 16:43:47.901 [main] DEBUG nextflow.config.ConfigBuilder - Available config profiles: [bih, cfc_dev, uzl_omics, ifb_core, embl_hd, mcw_rcc, denbi_qbic, alice, mjolnir_globe, uppmax, giga, verily_workbench, incliva, ilifu, ki_luria, uge, icr_alma, rosalind_uge, lugh, mccleary, unibe_ibu, vai, czbiohub_aws, jax, roslin, iris, tes, unc_longleaf, tigem, tubingen_apg, apollo, ipop_up, vsc_calcua, pdc_kth, saga_sigma2, ceci_nic5, ccga_cau, humantechnopole, stjude, daisybio, eddie, medair, biowulf, mahuika, apptainer, bi, bigpurple, adcra, cedars, pawsey_setonix, vsc_kul_uhasselt, purdue_gautschi, rki, ucl_myriad, charliecloud, fred_hutch, seattlechildrens, ceres, purdue_negishi, munin, rosalind, hasta, cfc, emulate_amd64, uzh, shu_bmrc, ebi_codon_slurm, ebc, ccga_dx, crick, ku_sund_danhead, marvin, lrz_cm4, purdue_bell, shifter, biohpc_gen, kelvin2, mana, mamba, york_viking, unc_lccc, wehi, awsbatch, arcc, ceci_dragon2, imperial, maestro, cannon, genotoul, nci_gadi, charite, abims, eva_grace, janelia, nu_genomics, googlebatch, oist, sahmri, snellius, kaust, alliance_canada, arm64, mpcdf, leicester, vsc_ugent, create, sage, cambridge, jex, podman, ebi_codon, cheaha, xanadu, nyu_hpc, test, marjorie, palmetto, computerome, ucd_sonic, gpu, seg_globe, mssm, sanger, dkfz, bluebear, pasteur, vt_arc, einstein, ethz_euler, m3c, test_full, imb, ucl_cscluster, tuos_stanage, azurebatch, seadragon, crukmi, csiro_petrichor, naiss, qmul_apocrita, wave, docker, engaging, gis, hypatia, psmn, eva, unity, cropdiversityhpc, nygc, fgcz, conda, crg, singularity, mpcdf_viper, dirac, self_hosted_runner, tufts, uw_hyak_pedslabs, binac2, debug, hki_genie, genouest, cbe, unsw_katana, utd_juno, hazel, phoenix, seawulf, uod_hpc, fub_curta, lovelace, uct_hpc, fsu_draco]
+Dec-03 16:43:47.959 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins declared=[nf-schema@2.5.1]
+Dec-03 16:43:47.960 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Dec-03 16:43:47.960 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[nf-schema@2.5.1]
+Dec-03 16:43:48.290 [main] DEBUG n.plugin.HttpPluginRepository - Registry request: https://registry.nextflow.io/api/v1/plugins/dependencies?plugins=nf-schema%402.5.1&nextflowVersion=25.10.1
+- code: 200
+- body: {"plugins":[{"id":"nf-schema","releases":[{"version":"2.5.1","url":"https://registry.nextflow.io/api/v1/plugins/nf-schema/2.5.1/download/nf-schema-2.5.1.zip","date":"2025-09-02T14:48:39.714892Z","sha512sum":"82c9c17a9f77319386e670e7b52cf79b067320001f083ccdfec77dada9fd53499506200fd10b493cf8f6fc0420f42e2314481c353ca14b3a92f354bf07ad5c13","requires":">=25.04.0","dependsOn":[],"status":"PUBLISHED"}],"projectUrl":"https://github.com/nextflow-io/nf-schema","provider":"nextflow-io"}]}
+Dec-03 16:43:48.341 [main] DEBUG nextflow.plugin.PluginUpdater - Installing plugin nf-schema version: 2.5.1
+Dec-03 16:43:48.362 [main] INFO  org.pf4j.AbstractPluginManager - Plugin 'nf-schema@2.5.1' resolved
+Dec-03 16:43:48.363 [main] INFO  org.pf4j.AbstractPluginManager - Start plugin 'nf-schema@2.5.1'
+Dec-03 16:43:48.370 [main] DEBUG nextflow.plugin.BasePlugin - Plugin started nf-schema@2.5.1
+Dec-03 16:43:48.381 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /lustre/nvwulf/home/agilgomez/.nextflow/secrets/store.json
+Dec-03 16:43:48.385 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@46702c26] - activable => nextflow.secret.LocalSecretsProvider@46702c26
+Dec-03 16:43:48.388 [main] DEBUG nextflow.cli.CmdRun - Applied DSL=2 by global default
+Dec-03 16:43:48.390 [main] DEBUG nextflow.cli.CmdRun - Launching `https://github.com/nf-core/mcmicro` [determined_colden] DSL2 - revision: f440000157 [2.0.0]
+Dec-03 16:43:48.450 [main] DEBUG nextflow.Session - Session UUID: 48915574-b040-46c7-8b7e-d85de99c588a
+Dec-03 16:43:48.452 [main] DEBUG nextflow.Session - Run name: determined_colden
+Dec-03 16:43:48.453 [main] DEBUG nextflow.Session - Executor pool size: 2
+Dec-03 16:43:48.464 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Dec-03 16:43:48.471 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=10; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Dec-03 16:43:48.492 [main] DEBUG nextflow.cli.CmdRun - 
   Version: 25.10.1 build 10547
   Created: 28-11-2025 11:09 UTC (06:09 EDT)
-  System: Linux 5.14.0-687.61.1.el9_8.x86_64
-  Runtime: Groovy 4.0.28 on OpenJDK 64-Bit Server VM 17.0.21+9-LTS
+  System: Linux 5.14.0-687.56.1.el9_8.x86_64
+  Runtime: Groovy 4.0.28 on OpenJDK 64-Bit Server VM 17.0.20.1+1-LTS
   Encoding: UTF-8 (UTF-8)
-  Process: 2445993@login1 [10.10.0.210]
-  CPUs: 64 - Mem: 503.6 GB (284 GB) - Swap: 0 (0)
-Dec-02 12:48:05.363 [main] DEBUG nextflow.Session - Work-dir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/workshop/work [lustre]
-Dec-02 12:48:05.364 [main] DEBUG nextflow.Session - Script base path does not exist or is not a directory: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/workshop/bin
-Dec-02 12:48:05.369 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
-Dec-02 12:48:05.375 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
-Dec-02 12:48:05.377 [main] DEBUG nextflow.Session - Observer factory (v2): DefaultObserverFactory
-Dec-02 12:48:05.401 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
-Dec-02 12:48:05.406 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 65; maxThreads: 1000
-Dec-02 12:48:05.899 [main] DEBUG nextflow.Session - Session start
-Dec-02 12:48:06.499 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
-Dec-02 12:48:06.878 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: slurm
-Dec-02 12:48:06.878 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'slurm'
-Dec-02 12:48:06.957 [main] DEBUG nextflow.executor.Executor - [warm up] executor > slurm
-Dec-02 12:48:06.962 [main] DEBUG n.processor.TaskPollingMonitor - Creating task monitor for executor 'slurm' > capacity: 99; pollInterval: 5s; dumpInterval: 5m 
-Dec-02 12:48:06.963 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: slurm)
-Dec-02 12:48:06.964 [main] DEBUG n.processor.TaskPollingMonitor - Creating submit rate limit of 5 submissions per 1 seconds
-Dec-02 12:48:06.965 [main] DEBUG n.executor.AbstractGridExecutor - Creating executor 'slurm' > queue-stat-interval: 1m
-Dec-02 12:48:06.978 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'STAGING_RAWDATA': maxForks=0; fair=false; array=0
-Dec-02 12:48:07.070 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: slurm
-Dec-02 12:48:07.070 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'slurm'
-Dec-02 12:48:07.071 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'MAKE_SAMPLES_TSV': maxForks=0; fair=false; array=0
-Dec-02 12:48:07.073 [main] DEBUG nextflow.Session - Workflow process names [dsl2]: MAKE_SAMPLES_TSV, STAGING_RAWDATA, STAGING_PREPROCESSED
-Dec-02 12:48:07.080 [main] WARN  nextflow.Session - There's no process matching config selector: registration:ashlar
-Dec-02 12:48:07.081 [main] WARN  nextflow.Session - There's no process matching config selector: background:backsub
-Dec-02 12:48:07.081 [main] WARN  nextflow.Session - There's no process matching config selector: segmentation:s3seg
-Dec-02 12:48:07.081 [main] WARN  nextflow.Session - There's no process matching config selector: segmentation:worker
-Dec-02 12:48:07.081 [main] WARN  nextflow.Session - There's no process matching config selector: downstream:worker
-Dec-02 12:48:07.082 [main] DEBUG nextflow.Session - Igniting dataflow network (3)
-Dec-02 12:48:07.085 [PathVisitor-1] DEBUG nextflow.file.PathVisitor - files for syntax: glob; folder: tonsils/exp1/RawData/R1/C1/; pattern: ROI*; options: [type:dir]
-Dec-02 12:48:07.085 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > STAGING_RAWDATA
-Dec-02 12:48:07.086 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > MAKE_SAMPLES_TSV
-Dec-02 12:48:07.086 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
-  Script_d22273e97c639dd2: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/workshop/3.staging.nf
-Dec-02 12:48:07.086 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
-Dec-02 12:48:07.086 [main] DEBUG nextflow.Session - Session await
-Dec-02 12:48:07.733 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process STAGING_RAWDATA (2_ROI2) > jobId: 19798257; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/workshop/work/9a/c35fdb6ae70f35d195c50ab4990b1f
-Dec-02 12:48:07.733 [Task submitter] INFO  nextflow.Session - [9a/c35fdb] Submitted process > STAGING_RAWDATA (2_ROI2)
-Dec-02 12:48:07.849 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process STAGING_RAWDATA (1_ROI1) > jobId: 19798258; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/workshop/work/9f/507898e66ce5ec4811b30f2b69fa45
-Dec-02 12:48:07.849 [Task submitter] INFO  nextflow.Session - [9f/507898] Submitted process > STAGING_RAWDATA (1_ROI1)
-Dec-02 12:48:07.977 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process STAGING_RAWDATA (3_ROI3) > jobId: 19798259; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/workshop/work/14/fd601a656d56ef1365a79c33fb3a95
-Dec-02 12:48:07.977 [Task submitter] INFO  nextflow.Session - [14/fd601a] Submitted process > STAGING_RAWDATA (3_ROI3)
-Dec-02 12:48:08.093 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process STAGING_RAWDATA (4_ROI4) > jobId: 19798260; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/workshop/work/19/efae4479810a8c82c0dc7113523e26
-Dec-02 12:48:08.094 [Task submitter] INFO  nextflow.Session - [19/efae44] Submitted process > STAGING_RAWDATA (4_ROI4)
-Dec-02 12:49:47.055 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19798257; id: 4; name: STAGING_RAWDATA (2_ROI2); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/workshop/work/9a/c35fdb6ae70f35d195c50ab4990b1f started: 1796233691972; exited: 2026-12-02T17:49:43Z; ]
-Dec-02 12:49:47.055 [Task monitor] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'TaskFinalizer' minSize=10; maxSize=192; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
-Dec-02 12:49:47.074 [TaskFinalizer-1] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'PublishDir' minSize=10; maxSize=192; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
-Dec-02 12:50:12.030 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19798258; id: 1; name: STAGING_RAWDATA (1_ROI1); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/workshop/work/9f/507898e66ce5ec4811b30f2b69fa45 started: 1796233692051; exited: 2026-12-02T17:50:08Z; ]
-Dec-02 12:51:06.993 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19798259; id: 2; name: STAGING_RAWDATA (3_ROI3); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/workshop/work/14/fd601a656d56ef1365a79c33fb3a95 started: 1796233692053; exited: 2026-12-02T17:51:05Z; ]
-Dec-02 12:51:57.233 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19798260; id: 3; name: STAGING_RAWDATA (4_ROI4); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/workshop/work/19/efae4479810a8c82c0dc7113523e26 started: 1796233796976; exited: 2026-12-02T17:51:52Z; ]
-Dec-02 12:51:57.419 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process MAKE_SAMPLES_TSV (samples manifest) > jobId: 19798265; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/workshop/work/66/5c7ecf68835b7c9dd516ad6db5bf7b
-Dec-02 12:51:57.419 [Task submitter] INFO  nextflow.Session - [66/5c7ecf] Submitted process > MAKE_SAMPLES_TSV (samples manifest)
-Dec-02 12:52:02.080 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19798265; id: 5; name: MAKE_SAMPLES_TSV (samples manifest); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/workshop/work/66/5c7ecf68835b7c9dd516ad6db5bf7b started: 1796233921986; exited: 2026-12-02T17:52:00Z; ]
-Dec-02 12:52:02.086 [main] DEBUG nextflow.Session - Session await > all processes finished
-Dec-02 12:52:06.985 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: slurm) - terminating tasks monitor poll loop
-Dec-02 12:52:06.985 [main] DEBUG nextflow.Session - Session await > all barriers passed
-Dec-02 12:52:06.990 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'TaskFinalizer' shutdown completed (hard=false)
-Dec-02 12:52:06.990 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'PublishDir' shutdown completed (hard=false)
-Dec-02 12:52:06.996 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=5; failedCount=0; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=2h 16m 4s; failedDuration=0ms; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=3; peakCpus=48; peakMemory=192 GB; ]
-Dec-02 12:52:07.483 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
-Dec-02 12:52:07.496 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'FileTransfer' shutdown completed (hard=false)
-Dec-02 12:52:07.496 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye
+  Process: 548386@b40x4-10 [10.10.0.215]
+  CPUs: 2 - Mem: 503.6 GB (266.1 GB) - Swap: 0 (0)
+Dec-03 16:43:48.529 [main] DEBUG nextflow.Session - Work-dir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/3_ROI3/rack-01-well-C01-roi-003-exp-2/work_nfcore [lustre]
+Dec-03 16:43:48.573 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+Dec-03 16:43:48.590 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+Dec-03 16:43:48.593 [main] DEBUG nextflow.Session - Observer factory (v2): DefaultObserverFactory
+Dec-03 16:43:48.618 [main] DEBUG nextflow.Session - Observer factory (v2): ValidationObserverFactory
+Dec-03 16:43:48.676 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Dec-03 16:43:48.688 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 3; maxThreads: 1000
+Dec-03 16:43:48.700 [main] ERROR nextflow.cli.Launcher - Unable to acquire lock on session with ID 48915574-b040-46c7-8b7e-d85de99c588a
+
+Common reasons for this error are:
+ - You are trying to resume the execution of an already running pipeline
+ - A previous execution was abruptly interrupted, leaving the session open
+
+You can see which process is holding the lock file by using the following command:
+ - lsof /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/.nextflow/cache/48915574-b040-46c7-8b7e-d85de99c588a/db/LOCK
+java.io.IOException: Unable to acquire lock on session with ID 48915574-b040-46c7-8b7e-d85de99c588a
+
+Common reasons for this error are:
+ - You are trying to resume the execution of an already running pipeline
+ - A previous execution was abruptly interrupted, leaving the session open
+
+You can see which process is holding the lock file by using the following command:
+ - lsof /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/.nextflow/cache/48915574-b040-46c7-8b7e-d85de99c588a/db/LOCK
+	at nextflow.cache.DefaultCacheStore.openDb(DefaultCacheStore.groovy:91)
+	at nextflow.cache.DefaultCacheStore.open(DefaultCacheStore.groovy:106)
+	at nextflow.cache.DefaultCacheStore.open(DefaultCacheStore.groovy)
+	at nextflow.cache.CacheDB.open(CacheDB.groovy:59)
+	at nextflow.Session.init(Session.groovy:470)
+	at nextflow.script.ScriptRunner.execute(ScriptRunner.groovy:130)
+	at nextflow.cli.CmdRun.run(CmdRun.groovy:429)
+	at nextflow.cli.Launcher.run(Launcher.groovy:515)
+	at nextflow.cli.Launcher.main(Launcher.groovy:675)

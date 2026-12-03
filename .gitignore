@@ -6,3 +6,5 @@ workshop/tonsils_exp2r
 workshop/work
 workshop/*.log
 workshop/.nextflow
+workshop/*.out
+workshop/*.json

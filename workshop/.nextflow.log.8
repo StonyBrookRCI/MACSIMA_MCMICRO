@@ -1,0 +1,593 @@
+Dec-03 15:45:54.883 [main] DEBUG nextflow.cli.Launcher - $> nextflow run nf-core/mcmicro -r 2.0.0 -resume --input_cycle /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/nfcore_input/samplesheet.csv --marker_sheet /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/nfcore_input/markersheet.csv --outdir /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/nfcore --backsub true --segmentation mccellpose --tma_dearray false -profile singularity -work-dir /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore -c /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/0.nvwulf.config
+Dec-03 15:45:55.030 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 25.10.1
+Dec-03 15:45:55.054 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/lustre/nvwulf/home/agilgomez/.nextflow/plugins; core-plugins: nf-amazon@3.4.2,nf-azure@1.20.2,nf-cloudcache@0.5.0,nf-codecommit@0.5.0,nf-console@1.3.0,nf-google@1.23.3,nf-k8s@1.2.2,nf-tower@1.17.2,nf-wave@1.16.1
+Dec-03 15:45:55.075 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Dec-03 15:45:55.077 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Dec-03 15:45:55.079 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.12.0 in 'deployment' mode
+Dec-03 15:45:55.094 [main] DEBUG nextflow.util.RetryConfig - Missing nextflow session - using default retry config
+Dec-03 15:45:55.258 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Dec-03 15:45:55.267 [main] DEBUG nextflow.scm.ProviderConfig - Using SCM config path: /lustre/nvwulf/home/agilgomez/.nextflow/scm
+Dec-03 15:45:55.931 [main] DEBUG nextflow.scm.AssetManager - Git config: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/.git/config; branch: master; remote: origin; url: https://github.com/nf-core/mcmicro.git
+Dec-03 15:45:55.956 [main] DEBUG nextflow.scm.RepositoryFactory - Found Git repository result: [RepositoryFactory]
+Dec-03 15:45:55.963 [main] DEBUG nextflow.scm.AssetManager - Git config: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/.git/config; branch: master; remote: origin; url: https://github.com/nf-core/mcmicro.git
+Dec-03 15:45:56.454 [main] DEBUG nextflow.config.ConfigBuilder - Found config base: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/nextflow.config
+Dec-03 15:45:56.458 [main] DEBUG nextflow.config.ConfigBuilder - User config file: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/0.nvwulf.config
+Dec-03 15:45:56.459 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/nextflow.config
+Dec-03 15:45:56.460 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/0.nvwulf.config
+Dec-03 15:45:56.479 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `singularity`
+Dec-03 15:45:57.547 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `singularity`
+Dec-03 15:45:57.638 [main] DEBUG nextflow.config.ConfigBuilder - Available config profiles: [bih, cfc_dev, uzl_omics, ifb_core, embl_hd, mcw_rcc, denbi_qbic, alice, mjolnir_globe, uppmax, giga, verily_workbench, incliva, ilifu, ki_luria, uge, icr_alma, rosalind_uge, lugh, mccleary, unibe_ibu, vai, czbiohub_aws, jax, roslin, iris, tes, unc_longleaf, tigem, tubingen_apg, apollo, ipop_up, vsc_calcua, pdc_kth, saga_sigma2, ceci_nic5, ccga_cau, humantechnopole, stjude, daisybio, eddie, medair, biowulf, mahuika, apptainer, bi, bigpurple, adcra, cedars, pawsey_setonix, vsc_kul_uhasselt, purdue_gautschi, rki, ucl_myriad, charliecloud, fred_hutch, seattlechildrens, ceres, purdue_negishi, munin, rosalind, hasta, cfc, emulate_amd64, uzh, shu_bmrc, ebi_codon_slurm, ebc, ccga_dx, crick, ku_sund_danhead, marvin, lrz_cm4, purdue_bell, shifter, biohpc_gen, kelvin2, mana, mamba, york_viking, unc_lccc, wehi, awsbatch, arcc, ceci_dragon2, imperial, maestro, cannon, genotoul, nci_gadi, charite, abims, eva_grace, janelia, nu_genomics, googlebatch, oist, sahmri, snellius, kaust, alliance_canada, arm64, mpcdf, leicester, vsc_ugent, create, sage, cambridge, jex, podman, ebi_codon, cheaha, xanadu, nyu_hpc, test, marjorie, palmetto, computerome, ucd_sonic, gpu, seg_globe, mssm, sanger, dkfz, bluebear, pasteur, vt_arc, einstein, ethz_euler, m3c, test_full, imb, ucl_cscluster, tuos_stanage, azurebatch, seadragon, crukmi, csiro_petrichor, naiss, qmul_apocrita, wave, docker, engaging, gis, hypatia, psmn, eva, unity, cropdiversityhpc, nygc, fgcz, conda, crg, singularity, mpcdf_viper, dirac, self_hosted_runner, tufts, uw_hyak_pedslabs, binac2, debug, hki_genie, genouest, cbe, unsw_katana, utd_juno, hazel, phoenix, seawulf, uod_hpc, fub_curta, lovelace, uct_hpc, fsu_draco]
+Dec-03 15:45:57.679 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins declared=[nf-schema@2.5.1]
+Dec-03 15:45:57.679 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Dec-03 15:45:57.679 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[nf-schema@2.5.1]
+Dec-03 15:45:58.081 [main] DEBUG n.plugin.HttpPluginRepository - Registry request: https://registry.nextflow.io/api/v1/plugins/dependencies?plugins=nf-schema%402.5.1&nextflowVersion=25.10.1
+- code: 200
+- body: {"plugins":[{"id":"nf-schema","releases":[{"version":"2.5.1","url":"https://registry.nextflow.io/api/v1/plugins/nf-schema/2.5.1/download/nf-schema-2.5.1.zip","date":"2025-09-02T14:48:39.714892Z","sha512sum":"82c9c17a9f77319386e670e7b52cf79b067320001f083ccdfec77dada9fd53499506200fd10b493cf8f6fc0420f42e2314481c353ca14b3a92f354bf07ad5c13","requires":">=25.04.0","dependsOn":[],"status":"PUBLISHED"}],"projectUrl":"https://github.com/nextflow-io/nf-schema","provider":"nextflow-io"}]}
+Dec-03 15:45:58.116 [main] DEBUG nextflow.plugin.PluginUpdater - Installing plugin nf-schema version: 2.5.1
+Dec-03 15:45:58.254 [main] INFO  org.pf4j.AbstractPluginManager - Plugin 'nf-schema@2.5.1' resolved
+Dec-03 15:45:58.254 [main] INFO  org.pf4j.AbstractPluginManager - Start plugin 'nf-schema@2.5.1'
+Dec-03 15:45:58.268 [main] DEBUG nextflow.plugin.BasePlugin - Plugin started nf-schema@2.5.1
+Dec-03 15:45:58.282 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /lustre/nvwulf/home/agilgomez/.nextflow/secrets/store.json
+Dec-03 15:45:58.286 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@74707df8] - activable => nextflow.secret.LocalSecretsProvider@74707df8
+Dec-03 15:45:58.290 [main] DEBUG nextflow.cli.CmdRun - Applied DSL=2 by global default
+Dec-03 15:45:58.291 [main] DEBUG nextflow.cli.CmdRun - Launching `https://github.com/nf-core/mcmicro` [serene_bell] DSL2 - revision: f440000157 [2.0.0]
+Dec-03 15:45:58.367 [main] DEBUG nextflow.Session - Session UUID: 48915574-b040-46c7-8b7e-d85de99c588a
+Dec-03 15:45:58.368 [main] DEBUG nextflow.Session - Run name: serene_bell
+Dec-03 15:45:58.368 [main] DEBUG nextflow.Session - Executor pool size: 2
+Dec-03 15:45:58.384 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Dec-03 15:45:58.389 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=10; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Dec-03 15:45:58.401 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 25.10.1 build 10547
+  Created: 28-11-2025 11:09 UTC (06:09 EDT)
+  System: Linux 5.14.0-687.56.1.el9_8.x86_64
+  Runtime: Groovy 4.0.28 on OpenJDK 64-Bit Server VM 17.0.20.1+1-LTS
+  Encoding: UTF-8 (UTF-8)
+  Process: 449655@b40x4-09 [10.10.0.178]
+  CPUs: 2 - Mem: 503.7 GB (310.2 GB) - Swap: 0 (0)
+Dec-03 15:45:58.431 [main] DEBUG nextflow.Session - Work-dir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore [lustre]
+Dec-03 15:45:58.460 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+Dec-03 15:45:58.470 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+Dec-03 15:45:58.472 [main] DEBUG nextflow.Session - Observer factory (v2): DefaultObserverFactory
+Dec-03 15:45:58.486 [main] DEBUG nextflow.Session - Observer factory (v2): ValidationObserverFactory
+Dec-03 15:45:58.530 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Dec-03 15:45:58.540 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 3; maxThreads: 1000
+Dec-03 15:45:58.767 [main] DEBUG nextflow.Session - Session start
+Dec-03 15:45:58.774 [main] DEBUG nextflow.trace.TraceFileObserver - Workflow started -- trace file: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/nfcore/pipeline_info/execution_trace_2026-12-03_15-45-56.txt
+Dec-03 15:45:58.946 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Dec-03 15:45:59.358 [main] DEBUG nextflow.script.IncludeDef - Loading included plugin extensions with names: [paramsSummaryMap:paramsSummaryMap]; plugin Id: nf-schema
+Dec-03 15:45:59.378 [main] DEBUG n.validation.config.ValidationConfig - Set `validation.monochromeLogs` to false
+Dec-03 15:45:59.381 [main] DEBUG n.validation.config.ValidationConfig - Added the following parameters to the ignored parameters: [genomes]
+Dec-03 15:46:00.093 [main] DEBUG nextflow.script.IncludeDef - Loading included plugin extensions with names: [paramsSummaryLog:paramsSummaryLog]; plugin Id: nf-schema
+Dec-03 15:46:00.094 [main] DEBUG nextflow.script.IncludeDef - Loading included plugin extensions with names: [validateParameters:validateParameters]; plugin Id: nf-schema
+Dec-03 15:46:00.095 [main] DEBUG nextflow.script.IncludeDef - Loading included plugin extensions with names: [paramsHelp:paramsHelp]; plugin Id: nf-schema
+Dec-03 15:46:00.100 [main] DEBUG nextflow.script.IncludeDef - Loading included plugin extensions with names: [paramsSummaryMap:paramsSummaryMap]; plugin Id: nf-schema
+Dec-03 15:46:00.101 [main] DEBUG nextflow.script.IncludeDef - Loading included plugin extensions with names: [samplesheetToList:samplesheetToList]; plugin Id: nf-schema
+Dec-03 15:46:00.101 [main] DEBUG nextflow.script.IncludeDef - Loading included plugin extensions with names: [paramsHelp:paramsHelp]; plugin Id: nf-schema
+Dec-03 15:46:01.250 [main] DEBUG nextflow.script.IncludeDef - Loading included plugin extensions with names: [paramsSummaryLog:paramsSummaryLog]; plugin Id: nf-schema
+Dec-03 15:46:01.251 [main] DEBUG nextflow.script.IncludeDef - Loading included plugin extensions with names: [validateParameters:validateParameters]; plugin Id: nf-schema
+Dec-03 15:46:01.252 [main] DEBUG nextflow.script.IncludeDef - Loading included plugin extensions with names: [paramsHelp:paramsHelp]; plugin Id: nf-schema
+Dec-03 15:46:01.254 [main] DEBUG nextflow.script.IncludeDef - Loading included plugin extensions with names: [paramsSummaryMap:paramsSummaryMap]; plugin Id: nf-schema
+Dec-03 15:46:01.255 [main] DEBUG nextflow.script.IncludeDef - Loading included plugin extensions with names: [samplesheetToList:samplesheetToList]; plugin Id: nf-schema
+Dec-03 15:46:01.256 [main] DEBUG nextflow.script.IncludeDef - Loading included plugin extensions with names: [paramsHelp:paramsHelp]; plugin Id: nf-schema
+Dec-03 15:46:01.396 [main] INFO  nextflow.Nextflow - 
+-[2m----------------------------------------------------[0m-
+                                        [0;32m,--.[0;30m/[0;32m,-.[0m
+[0;34m        ___     __   __   __   ___     [0;32m/,-._.--~'[0m
+[0;34m  |\ | |__  __ /  ` /  \ |__) |__         [0;33m}  {[0m
+[0;34m  | \| |       \__, \__/ |  \ |___     [0;32m\`-._,-`-,[0m
+                                        [0;32m`._,._,'[0m
+[0;35m  nf-core/mcmicro 2.0.0[0m
+-[2m----------------------------------------------------[0m-
+
+Dec-03 15:46:01.462 [main] INFO  nextflow.Nextflow - [1mInput/output options[0m
+  [0;34minput_cycle        : [0;32m/lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/nfcore_input/samplesheet.csv[0m
+  [0;34moutdir             : [0;32m/lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/nfcore[0m
+  [0;34mmarker_sheet       : [0;32m/lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/nfcore_input/markersheet.csv[0m
+  [0;34msegmentation       : [0;32mmccellpose[0m
+  [0;34mcellpose_model     : [0;32m[][0m
+  [0;34mbacksub            : [0;32mtrue[0m
+
+[1mGeneric options[0m
+  [0;34mtrace_report_suffix: [0;32m2026-12-03_15-45-56[0m
+
+[1mCore Nextflow options[0m
+  [0;34mrevision           : [0;32m2.0.0[0m
+  [0;34mrunName            : [0;32mserene_bell[0m
+  [0;34mcontainerEngine    : [0;32msingularity[0m
+  [0;34mlaunchDir          : [0;32m/lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop[0m
+  [0;34mworkDir            : [0;32m/lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore[0m
+  [0;34mprojectDir         : [0;32m/lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro[0m
+  [0;34muserName           : [0;32magilgomez[0m
+  [0;34mprofile            : [0;32msingularity[0m
+  [0;34mconfigFiles        : [0;32m/lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/nextflow.config, /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/0.nvwulf.config[0m
+
+!! Only displaying parameters that differ from the pipeline defaults !!
+-[2m----------------------------------------------------[0m-
+Dec-03 15:46:01.464 [main] INFO  nextflow.Nextflow - 
+* The pipeline
+    https://doi.org/10.5281/zenodo.21109886
+
+* The nf-core framework
+    https://doi.org/10.1038/s41587-020-0439-x
+
+* Software dependencies
+    https://github.com/nf-core/mcmicro/blob/master/CITATIONS.md
+
+Dec-03 15:46:01.478 [main] DEBUG n.v.parameters.ParameterValidator - Starting parameters validation
+Dec-03 15:46:01.607 [main] DEBUG n.v.v.evaluators.SchemaEvaluator - Started validating /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/nfcore_input/samplesheet.csv
+Dec-03 15:46:01.674 [main] DEBUG n.v.v.evaluators.SchemaEvaluator - Validation of file '/lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/nfcore_input/samplesheet.csv' passed!
+Dec-03 15:46:01.676 [main] DEBUG n.v.v.evaluators.SchemaEvaluator - Started validating /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/nfcore_input/markersheet.csv
+Dec-03 15:46:01.732 [main] DEBUG n.v.v.evaluators.SchemaEvaluator - Validation of file '/lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/nfcore_input/markersheet.csv' passed!
+Dec-03 15:46:01.749 [main] DEBUG n.v.parameters.ParameterValidator - Finishing parameters validation
+Dec-03 15:46:02.011 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF
+Dec-03 15:46:02.013 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:BFTOOLS_SHOWINF` matches process NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF
+Dec-03 15:46:02.021 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: slurm
+Dec-03 15:46:02.021 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'slurm'
+Dec-03 15:46:02.030 [main] DEBUG nextflow.executor.Executor - [warm up] executor > slurm
+Dec-03 15:46:02.035 [main] DEBUG n.processor.TaskPollingMonitor - Creating task monitor for executor 'slurm' > capacity: 99; pollInterval: 5s; dumpInterval: 5m 
+Dec-03 15:46:02.036 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: slurm)
+Dec-03 15:46:02.037 [main] DEBUG n.processor.TaskPollingMonitor - Creating submit rate limit of 5 submissions per 1 seconds
+Dec-03 15:46:02.039 [main] DEBUG n.executor.AbstractGridExecutor - Creating executor 'slurm' > queue-stat-interval: 1m
+Dec-03 15:46:02.052 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF': maxForks=0; fair=false; array=0
+Dec-03 15:46:02.075 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION
+Dec-03 15:46:02.076 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:.*:OMEVALIDATION` matches process NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION
+Dec-03 15:46:02.077 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: slurm
+Dec-03 15:46:02.077 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'slurm'
+Dec-03 15:46:02.078 [main] WARN  nextflow.executor.ExecutorFactory - Process 'NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION' cannot be executed by 'slurm' executor -- Using 'local' executor instead
+Dec-03 15:46:02.080 [main] DEBUG nextflow.executor.Executor - [warm up] executor > local
+Dec-03 15:46:02.081 [main] DEBUG n.processor.LocalPollingMonitor - Creating local task monitor for executor 'local' > cpus=2; memory=503.7 GB; capacity=99; pollInterval=100ms; dumpInterval=5m
+Dec-03 15:46:02.083 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: local)
+Dec-03 15:46:02.083 [main] DEBUG n.processor.TaskPollingMonitor - Creating submit rate limit of 5 submissions per 1 seconds
+Dec-03 15:46:02.084 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION': maxForks=0; fair=false; array=0
+Dec-03 15:46:02.151 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML
+Dec-03 15:46:02.154 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: slurm
+Dec-03 15:46:02.154 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'slurm'
+Dec-03 15:46:02.154 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML': maxForks=0; fair=false; array=0
+Dec-03 15:46:02.157 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_MARKERSHEET
+Dec-03 15:46:02.161 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: slurm
+Dec-03 15:46:02.161 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'slurm'
+Dec-03 15:46:02.161 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_MARKERSHEET': maxForks=0; fair=false; array=0
+Dec-03 15:46:02.164 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET
+Dec-03 15:46:02.166 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: slurm
+Dec-03 15:46:02.166 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'slurm'
+Dec-03 15:46:02.166 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET': maxForks=0; fair=false; array=0
+Dec-03 15:46:02.170 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_MULTI_SUMMARY
+Dec-03 15:46:02.172 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: slurm
+Dec-03 15:46:02.172 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'slurm'
+Dec-03 15:46:02.172 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_MULTI_SUMMARY': maxForks=0; fair=false; array=0
+Dec-03 15:46:02.179 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_MULTI_MATRIX_SUMMARY
+Dec-03 15:46:02.181 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: slurm
+Dec-03 15:46:02.181 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'slurm'
+Dec-03 15:46:02.181 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_MULTI_MATRIX_SUMMARY': maxForks=0; fair=false; array=0
+Dec-03 15:46:02.202 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_MCMICRO:MCMICRO:ASHLAR
+Dec-03 15:46:02.203 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:ASHLAR` matches process NFCORE_MCMICRO:MCMICRO:ASHLAR
+Dec-03 15:46:02.205 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: slurm
+Dec-03 15:46:02.205 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'slurm'
+Dec-03 15:46:02.205 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_MCMICRO:MCMICRO:ASHLAR': maxForks=0; fair=false; array=0
+Dec-03 15:46:02.225 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_MCMICRO:MCMICRO:BACKSUB
+Dec-03 15:46:02.226 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:BACKSUB` matches process NFCORE_MCMICRO:MCMICRO:BACKSUB
+Dec-03 15:46:02.228 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: slurm
+Dec-03 15:46:02.228 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'slurm'
+Dec-03 15:46:02.228 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_MCMICRO:MCMICRO:BACKSUB': maxForks=0; fair=false; array=0
+Dec-03 15:46:02.239 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_MCMICRO:MCMICRO:DEEPCELL_MESMER
+Dec-03 15:46:02.239 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:DEEPCELL_MESMER` matches process NFCORE_MCMICRO:MCMICRO:DEEPCELL_MESMER
+Dec-03 15:46:02.244 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: slurm
+Dec-03 15:46:02.244 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'slurm'
+Dec-03 15:46:02.244 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_MCMICRO:MCMICRO:DEEPCELL_MESMER': maxForks=0; fair=false; array=0
+Dec-03 15:46:02.255 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_MCMICRO:MCMICRO:CELLPOSE
+Dec-03 15:46:02.258 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:CELLPOSE` matches process NFCORE_MCMICRO:MCMICRO:CELLPOSE
+Dec-03 15:46:02.269 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: slurm
+Dec-03 15:46:02.269 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'slurm'
+Dec-03 15:46:02.269 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_MCMICRO:MCMICRO:CELLPOSE': maxForks=0; fair=false; array=0
+Dec-03 15:46:02.277 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low,process_gpu` for process with name NFCORE_MCMICRO:MCMICRO:MCCELLPOSE
+Dec-03 15:46:02.278 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_gpu` matches labels `process_low,process_gpu` for process with name NFCORE_MCMICRO:MCMICRO:MCCELLPOSE
+Dec-03 15:46:02.278 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:MCCELLPOSE` matches process NFCORE_MCMICRO:MCMICRO:MCCELLPOSE
+Dec-03 15:46:02.283 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: slurm
+Dec-03 15:46:02.283 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'slurm'
+Dec-03 15:46:02.283 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_MCMICRO:MCMICRO:MCCELLPOSE': maxForks=0; fair=false; array=0
+Dec-03 15:46:02.316 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_MCMICRO:MCMICRO:MCQUANT
+Dec-03 15:46:02.317 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:MCQUANT` matches process NFCORE_MCMICRO:MCMICRO:MCQUANT
+Dec-03 15:46:02.319 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: slurm
+Dec-03 15:46:02.319 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'slurm'
+Dec-03 15:46:02.320 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_MCMICRO:MCMICRO:MCQUANT': maxForks=0; fair=false; array=0
+Dec-03 15:46:02.395 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_MCMICRO:MCMICRO:MULTIQC
+Dec-03 15:46:02.396 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:MULTIQC` matches process NFCORE_MCMICRO:MCMICRO:MULTIQC
+Dec-03 15:46:02.398 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: slurm
+Dec-03 15:46:02.398 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'slurm'
+Dec-03 15:46:02.399 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_MCMICRO:MCMICRO:MULTIQC': maxForks=0; fair=false; array=0
+Dec-03 15:46:02.416 [main] DEBUG nextflow.Session - Config process names validation disabled as requested
+Dec-03 15:46:02.419 [main] DEBUG nextflow.Session - Igniting dataflow network (28)
+Dec-03 15:46:02.432 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF
+Dec-03 15:46:02.434 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION
+Dec-03 15:46:02.470 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML
+Dec-03 15:46:02.470 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_MARKERSHEET
+Dec-03 15:46:02.470 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET
+Dec-03 15:46:02.476 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_MULTI_SUMMARY
+Dec-03 15:46:02.476 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_MULTI_MATRIX_SUMMARY
+Dec-03 15:46:02.476 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_MCMICRO:MCMICRO:ASHLAR
+Dec-03 15:46:02.476 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_MCMICRO:MCMICRO:BACKSUB
+Dec-03 15:46:02.477 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_MCMICRO:MCMICRO:DEEPCELL_MESMER
+Dec-03 15:46:02.477 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_MCMICRO:MCMICRO:CELLPOSE
+Dec-03 15:46:02.477 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_MCMICRO:MCMICRO:MCCELLPOSE
+Dec-03 15:46:02.484 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_MCMICRO:MCMICRO:MCQUANT
+Dec-03 15:46:02.524 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_MCMICRO:MCMICRO:MULTIQC
+Dec-03 15:46:02.525 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  Script_aeeeeb98cf0c7bbf: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/modules/nf-core/coreograph/main.nf
+  Script_e40c097d1671fa0e: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/modules/local/omevalidation/main.nf
+  Script_68f01cff594f7b58: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/modules/nf-core/basicpy/main.nf
+  Script_feaf771925f0ca97: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/modules/nf-core/cellpose/main.nf
+  Script_fe13e78a95accc64: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/workflows/mcmicro.nf
+  Script_1687f00ad26ce2ca: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/modules/local/multi_xml_summary/main.nf
+  Script_9b367591c6092237: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/subworkflows/local/prelude/main.nf
+  Script_a64a54a01f8015c7: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/subworkflows/nf-core/utils_nfschema_plugin/main.nf
+  Script_6b9914c14fa1bfe5: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/modules/nf-core/mcquant/main.nf
+  Script_d2a0f75e453e4663: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/modules/local/summary_xml/main.nf
+  Script_e4cc658a22ab83c1: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/modules/local/multi_matrix_summary/main.nf
+  Script_e908d818d26bdb14: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/modules/nf-core/ashlar/main.nf
+  Script_6796c44575d87f42: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/modules/nf-core/deepcell/mesmer/main.nf
+  Script_4f612cfd8c52e8cd: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/subworkflows/nf-core/utils_nextflow_pipeline/main.nf
+  Script_02672cb65130e2c3: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/subworkflows/local/utils_nfcore_mcmicro_pipeline/main.nf
+  Script_e9611bc40bb4b646: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/main.nf
+  Script_5977f542cd315b9b: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/subworkflows/nf-core/utils_nfcore_pipeline/main.nf
+  Script_f19dd47df117608f: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/modules/nf-core/scimap/mcmicro/main.nf
+  Script_4841c2eeb1df7e94: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/modules/local/mccellpose/main.nf
+  Script_eda353bf4f739aea: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/modules/nf-core/backsub/main.nf
+  Script_02e485dc412eb914: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/modules/nf-core/bftools/showinf/main.nf
+  Script_4e822f9c251d6393: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/subworkflows/local/update_from_ome/main.nf
+  Script_b4e0f1c02b6ece00: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/modules/local/summary_samplesheet/main.nf
+  Script_134e90019f9f87ec: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/modules/nf-core/multiqc/main.nf
+  Script_d7ec6a4caee284e7: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/modules/local/summary_markersheet/main.nf
+Dec-03 15:46:02.525 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
+Dec-03 15:46:02.525 [main] DEBUG nextflow.Session - Session await
+Dec-03 15:46:02.535 [Actor Thread 13] DEBUG nextflow.container.SingularityCache - Singularity found local store for image=https://depot.galaxyproject.org/singularity/bftools:8.0.0--hdfd78af_0; path=/lustre/nvwulf/scratch/agilgomez/singularity/depot.galaxyproject.org-singularity-bftools-8.0.0--hdfd78af_0.img
+Dec-03 15:46:02.660 [Actor Thread 6] DEBUG nextflow.sort.BigSort - Sort completed -- entries: 1; slices: 1; internal sort time: 0.0 s; external sort time: 0.011 s; total time: 0.011 s
+Dec-03 15:46:02.653 [Actor Thread 12] DEBUG nextflow.sort.BigSort - Sort completed -- entries: 1; slices: 1; internal sort time: 0.002 s; external sort time: 0.004 s; total time: 0.006 s
+Dec-03 15:46:02.669 [Actor Thread 12] DEBUG nextflow.file.FileCollector - >> temp file exists? true
+Dec-03 15:46:02.670 [Actor Thread 6] DEBUG nextflow.file.FileCollector - >> temp file exists? false
+Dec-03 15:46:02.670 [Actor Thread 6] DEBUG nextflow.file.FileCollector - Missed collect-file cache -- cause: java.nio.file.NoSuchFileException: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/collect-file/8a50532a8765f4ecd2956300e43d3361
+Dec-03 15:46:02.679 [Actor Thread 12] DEBUG nextflow.file.FileCollector - Retrieved cached collect-files from: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/collect-file/f2a03a7271484e3d49598791d1fb7b56
+Dec-03 15:46:02.684 [Actor Thread 12] DEBUG nextflow.file.FileCollector - Deleting file collector temp dir: /tmp/nxf-16932999180948975693
+Dec-03 15:46:02.684 [Actor Thread 6] DEBUG nextflow.file.FileCollector - Saved collect-files list to: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/collect-file/8a50532a8765f4ecd2956300e43d3361
+Dec-03 15:46:02.685 [Actor Thread 6] DEBUG nextflow.file.FileCollector - Deleting file collector temp dir: /tmp/nxf-17275539709325526193
+Dec-03 15:46:02.715 [Actor Thread 4] INFO  nextflow.processor.TaskProcessor - [62/774565] Cached process > NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF (rack-01-well-C01-roi-004-exp-2_1)
+Dec-03 15:46:02.725 [Actor Thread 1] INFO  nextflow.processor.TaskProcessor - [5f/67cca0] Cached process > NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF (rack-01-well-C01-roi-004-exp-2_2)
+Dec-03 15:46:02.791 [Actor Thread 6] DEBUG nextflow.container.SingularityCache - Singularity found local store for image=https://depot.galaxyproject.org/singularity/pandas:2.2.1; path=/lustre/nvwulf/scratch/agilgomez/singularity/depot.galaxyproject.org-singularity-pandas-2.2.1.img
+Dec-03 15:46:02.795 [Actor Thread 15] DEBUG nextflow.util.HashBuilder - Hash asset file sha-256: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/bin/summary_xml.py
+Dec-03 15:46:02.803 [Actor Thread 4] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'PublishDir' minSize=10; maxSize=10; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Dec-03 15:46:02.805 [Actor Thread 11] INFO  nextflow.processor.TaskProcessor - [92/615766] Cached process > NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION (rack-01-well-C01-roi-004-exp-2_1)
+Dec-03 15:46:02.809 [Actor Thread 5] INFO  nextflow.processor.TaskProcessor - [23/aa2263] Cached process > NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION (rack-01-well-C01-roi-004-exp-2_2)
+Dec-03 15:46:02.835 [Actor Thread 10] DEBUG nextflow.util.HashBuilder - Hash asset file sha-256: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/bin/summary_samplesheet.py
+Dec-03 15:46:02.853 [Actor Thread 4] INFO  nextflow.processor.TaskProcessor - [b7/6e7b7a] Cached process > NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF (rack-01-well-C01-roi-004-exp-2_3)
+Dec-03 15:46:02.871 [Actor Thread 11] INFO  nextflow.processor.TaskProcessor - [7e/821d86] Cached process > NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF (rack-01-well-C01-roi-004-exp-2_4)
+Dec-03 15:46:02.891 [Actor Thread 8] INFO  nextflow.processor.TaskProcessor - [23/7f3531] Cached process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML (rack-01-well-C01-roi-004-exp-2_2)
+Dec-03 15:46:02.898 [Actor Thread 15] INFO  nextflow.processor.TaskProcessor - [c0/46560c] Cached process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML (rack-01-well-C01-roi-004-exp-2_1)
+Dec-03 15:46:02.927 [Actor Thread 20] INFO  nextflow.processor.TaskProcessor - [a8/48d917] Cached process > NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION (rack-01-well-C01-roi-004-exp-2_3)
+Dec-03 15:46:02.933 [Actor Thread 4] INFO  nextflow.processor.TaskProcessor - [18/9d1711] Cached process > NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF (rack-01-well-C01-roi-004-exp-2_5)
+Dec-03 15:46:02.940 [Actor Thread 2] INFO  nextflow.processor.TaskProcessor - [e6/a28c57] Cached process > NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION (rack-01-well-C01-roi-004-exp-2_5)
+Dec-03 15:46:02.999 [Actor Thread 13] INFO  nextflow.processor.TaskProcessor - [7e/7b73c1] Cached process > NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION (rack-01-well-C01-roi-004-exp-2_4)
+Dec-03 15:46:03.043 [Actor Thread 4] INFO  nextflow.processor.TaskProcessor - [6d/50a901] Cached process > NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF (rack-01-well-C01-roi-004-exp-2_7)
+Dec-03 15:46:03.045 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_1) > jobId: 19799399; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/d1/a290a53173f3cf6d2f5572eacfec6a
+Dec-03 15:46:03.045 [Task submitter] INFO  nextflow.Session - [d1/a290a5] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_1)
+Dec-03 15:46:03.056 [Actor Thread 24] INFO  nextflow.processor.TaskProcessor - [27/d86f3d] Cached process > NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION (rack-01-well-C01-roi-004-exp-2_7)
+Dec-03 15:46:03.072 [Actor Thread 11] INFO  nextflow.processor.TaskProcessor - [bc/c6eaa9] Cached process > NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF (rack-01-well-C01-roi-004-exp-2_6)
+Dec-03 15:46:03.081 [Actor Thread 4] INFO  nextflow.processor.TaskProcessor - [2b/2cd191] Cached process > NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION (rack-01-well-C01-roi-004-exp-2_6)
+Dec-03 15:46:03.107 [Actor Thread 23] INFO  nextflow.processor.TaskProcessor - [44/d962dd] Cached process > NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF (rack-01-well-C01-roi-004-exp-2_8)
+Dec-03 15:46:03.126 [Actor Thread 1] INFO  nextflow.processor.TaskProcessor - [8d/00c64f] Cached process > NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION (rack-01-well-C01-roi-004-exp-2_8)
+Dec-03 15:46:03.127 [Actor Thread 8] INFO  nextflow.processor.TaskProcessor - [7a/fa0599] Cached process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML (rack-01-well-C01-roi-004-exp-2_3)
+Dec-03 15:46:03.142 [Actor Thread 17] INFO  nextflow.processor.TaskProcessor - [bd/3b4d86] Cached process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML (rack-01-well-C01-roi-004-exp-2_5)
+Dec-03 15:46:03.146 [Actor Thread 11] INFO  nextflow.processor.TaskProcessor - [61/b25469] Cached process > NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF (rack-01-well-C01-roi-004-exp-2_10)
+Dec-03 15:46:03.154 [Actor Thread 24] INFO  nextflow.processor.TaskProcessor - [cd/cc40d4] Cached process > NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF (rack-01-well-C01-roi-004-exp-2_9)
+Dec-03 15:46:03.156 [Actor Thread 22] INFO  nextflow.processor.TaskProcessor - [82/5e5b46] Cached process > NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION (rack-01-well-C01-roi-004-exp-2_10)
+Dec-03 15:46:03.166 [Actor Thread 2] INFO  nextflow.processor.TaskProcessor - [56/9f88ba] Cached process > NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION (rack-01-well-C01-roi-004-exp-2_9)
+Dec-03 15:46:03.178 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_3) > jobId: 19799400; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/a5/08ca45a1c5b47d865a61a0a4d5278a
+Dec-03 15:46:03.178 [Task submitter] INFO  nextflow.Session - [a5/08ca45] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_3)
+Dec-03 15:46:03.182 [Actor Thread 23] INFO  nextflow.processor.TaskProcessor - [0e/4e13c4] Cached process > NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF (rack-01-well-C01-roi-004-exp-2_11)
+Dec-03 15:46:03.190 [Actor Thread 20] INFO  nextflow.processor.TaskProcessor - [e7/c12fe3] Cached process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML (rack-01-well-C01-roi-004-exp-2_4)
+Dec-03 15:46:03.208 [Actor Thread 25] INFO  nextflow.processor.TaskProcessor - [b9/0bae7b] Cached process > NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION (rack-01-well-C01-roi-004-exp-2_11)
+Dec-03 15:46:03.210 [Actor Thread 11] INFO  nextflow.processor.TaskProcessor - [93/f9ba5d] Cached process > NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF (rack-01-well-C01-roi-004-exp-2_12)
+Dec-03 15:46:03.216 [Actor Thread 15] INFO  nextflow.processor.TaskProcessor - [ab/e32401] Cached process > NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION (rack-01-well-C01-roi-004-exp-2_12)
+Dec-03 15:46:03.218 [Actor Thread 26] INFO  nextflow.processor.TaskProcessor - [2a/ad6124] Cached process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML (rack-01-well-C01-roi-004-exp-2_7)
+Dec-03 15:46:03.232 [Actor Thread 21] INFO  nextflow.processor.TaskProcessor - [bb/39dd32] Cached process > NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF (rack-01-well-C01-roi-004-exp-2_13)
+Dec-03 15:46:03.236 [Actor Thread 13] INFO  nextflow.processor.TaskProcessor - [8c/97399d] Cached process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML (rack-01-well-C01-roi-004-exp-2_6)
+Dec-03 15:46:03.243 [Actor Thread 8] INFO  nextflow.processor.TaskProcessor - [dc/694e94] Cached process > NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION (rack-01-well-C01-roi-004-exp-2_13)
+Dec-03 15:46:03.254 [Actor Thread 2] INFO  nextflow.processor.TaskProcessor - [6c/f3e5ed] Cached process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML (rack-01-well-C01-roi-004-exp-2_8)
+Dec-03 15:46:03.281 [Actor Thread 11] INFO  nextflow.processor.TaskProcessor - [56/a2f2af] Cached process > NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF (rack-01-well-C01-roi-004-exp-2_15)
+Dec-03 15:46:03.293 [Actor Thread 25] INFO  nextflow.processor.TaskProcessor - [af/2467c8] Cached process > NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION (rack-01-well-C01-roi-004-exp-2_15)
+Dec-03 15:46:03.302 [Actor Thread 15] INFO  nextflow.processor.TaskProcessor - [4a/f1be07] Cached process > NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF (rack-01-well-C01-roi-004-exp-2_14)
+Dec-03 15:46:03.302 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_2) > jobId: 19799401; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/e9/792ce738e20079756951e2b25afd2a
+Dec-03 15:46:03.302 [Task submitter] INFO  nextflow.Session - [e9/792ce7] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_2)
+Dec-03 15:46:03.304 [Actor Thread 2] INFO  nextflow.processor.TaskProcessor - [21/7e1ad4] Cached process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML (rack-01-well-C01-roi-004-exp-2_9)
+Dec-03 15:46:03.307 [Actor Thread 24] INFO  nextflow.processor.TaskProcessor - [02/be141a] Cached process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML (rack-01-well-C01-roi-004-exp-2_10)
+Dec-03 15:46:03.327 [Actor Thread 25] INFO  nextflow.processor.TaskProcessor - [a6/9d611b] Cached process > NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION (rack-01-well-C01-roi-004-exp-2_14)
+Dec-03 15:46:03.332 [Actor Thread 1] INFO  nextflow.processor.TaskProcessor - [b6/5abdcb] Cached process > NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF (rack-01-well-C01-roi-004-exp-2_16)
+Dec-03 15:46:03.355 [Actor Thread 17] INFO  nextflow.processor.TaskProcessor - [0f/b196f8] Cached process > NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION (rack-01-well-C01-roi-004-exp-2_16)
+Dec-03 15:46:03.363 [Actor Thread 13] INFO  nextflow.processor.TaskProcessor - [77/4f0b52] Cached process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML (rack-01-well-C01-roi-004-exp-2_11)
+Dec-03 15:46:03.376 [Actor Thread 26] INFO  nextflow.processor.TaskProcessor - [e7/1b77b1] Cached process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML (rack-01-well-C01-roi-004-exp-2_12)
+Dec-03 15:46:03.387 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_4) > jobId: 19799402; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/93/97af4a57a9ed0862b56ed77bfa3c91
+Dec-03 15:46:03.387 [Task submitter] INFO  nextflow.Session - [93/97af4a] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_4)
+Dec-03 15:46:03.391 [Actor Thread 11] INFO  nextflow.processor.TaskProcessor - [1f/a6c9b7] Cached process > NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF (rack-01-well-C01-roi-004-exp-2_17)
+Dec-03 15:46:03.400 [Actor Thread 21] INFO  nextflow.processor.TaskProcessor - [3b/d46e13] Cached process > NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF (rack-01-well-C01-roi-004-exp-2_18)
+Dec-03 15:46:03.407 [Actor Thread 24] INFO  nextflow.processor.TaskProcessor - [55/789fa8] Cached process > NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION (rack-01-well-C01-roi-004-exp-2_18)
+Dec-03 15:46:03.410 [Actor Thread 11] INFO  nextflow.processor.TaskProcessor - [74/6a0514] Cached process > NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION (rack-01-well-C01-roi-004-exp-2_17)
+Dec-03 15:46:03.411 [Actor Thread 2] INFO  nextflow.processor.TaskProcessor - [fc/3fd6f7] Cached process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML (rack-01-well-C01-roi-004-exp-2_13)
+Dec-03 15:46:03.417 [Actor Thread 15] INFO  nextflow.processor.TaskProcessor - [6c/844985] Cached process > NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF (rack-01-well-C01-roi-004-exp-2_19)
+Dec-03 15:46:03.425 [Actor Thread 4] INFO  nextflow.processor.TaskProcessor - [5c/e39848] Cached process > NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION (rack-01-well-C01-roi-004-exp-2_19)
+Dec-03 15:46:03.444 [Actor Thread 13] INFO  nextflow.processor.TaskProcessor - [73/9c83b4] Cached process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML (rack-01-well-C01-roi-004-exp-2_15)
+Dec-03 15:46:03.457 [Actor Thread 25] INFO  nextflow.processor.TaskProcessor - [6a/c8aafa] Cached process > NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF (rack-01-well-C01-roi-004-exp-2_21)
+Dec-03 15:46:03.463 [Actor Thread 4] INFO  nextflow.processor.TaskProcessor - [7f/4b073d] Cached process > NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION (rack-01-well-C01-roi-004-exp-2_21)
+Dec-03 15:46:03.475 [Actor Thread 17] INFO  nextflow.processor.TaskProcessor - [ff/07e918] Cached process > NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF (rack-01-well-C01-roi-004-exp-2_20)
+Dec-03 15:46:03.484 [Actor Thread 8] INFO  nextflow.processor.TaskProcessor - [66/0f0032] Cached process > NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION (rack-01-well-C01-roi-004-exp-2_20)
+Dec-03 15:46:03.485 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_5) > jobId: 19799403; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/dd/52402e23f355be9aeb740ec9a4abbe
+Dec-03 15:46:03.485 [Task submitter] INFO  nextflow.Session - [dd/52402e] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_5)
+Dec-03 15:46:03.495 [Actor Thread 2] INFO  nextflow.processor.TaskProcessor - [05/540a42] Cached process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML (rack-01-well-C01-roi-004-exp-2_14)
+Dec-03 15:46:03.503 [Actor Thread 13] INFO  nextflow.processor.TaskProcessor - [4f/37eef5] Cached process > NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF (rack-01-well-C01-roi-004-exp-2_22)
+Dec-03 15:46:03.505 [Actor Thread 23] INFO  nextflow.processor.TaskProcessor - [64/6d40a9] Cached process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML (rack-01-well-C01-roi-004-exp-2_16)
+Dec-03 15:46:03.517 [Actor Thread 26] INFO  nextflow.processor.TaskProcessor - [b1/a40b4a] Cached process > NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF (rack-01-well-C01-roi-004-exp-2_23)
+Dec-03 15:46:03.518 [Actor Thread 20] INFO  nextflow.processor.TaskProcessor - [e1/f304f3] Cached process > NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION (rack-01-well-C01-roi-004-exp-2_22)
+Dec-03 15:46:03.524 [Actor Thread 1] INFO  nextflow.processor.TaskProcessor - [ac/760639] Cached process > NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION (rack-01-well-C01-roi-004-exp-2_23)
+Dec-03 15:46:03.525 [Actor Thread 13] INFO  nextflow.processor.TaskProcessor - [f7/87e180] Cached process > NFCORE_MCMICRO:MCMICRO:BFTOOLS_SHOWINF (rack-01-well-C01-roi-004-exp-2_24)
+Dec-03 15:46:03.533 [Actor Thread 15] INFO  nextflow.processor.TaskProcessor - [06/bacfee] Cached process > NFCORE_MCMICRO:MCMICRO:UPDATE_FROM_OME:OMEVALIDATION (rack-01-well-C01-roi-004-exp-2_24)
+Dec-03 15:46:03.564 [Actor Thread 11] INFO  nextflow.processor.TaskProcessor - [c5/db04f8] Cached process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML (rack-01-well-C01-roi-004-exp-2_17)
+Dec-03 15:46:03.606 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_6) > jobId: 19799404; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/e4/89e0538cc6fab9a2631a0d984a812c
+Dec-03 15:46:03.607 [Task submitter] INFO  nextflow.Session - [e4/89e053] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_6)
+Dec-03 15:46:03.610 [Actor Thread 17] DEBUG nextflow.file.FileCollector - Deleting file collector temp dir: /tmp/nxf-16234066473528482239
+Dec-03 15:46:03.612 [Actor Thread 22] INFO  nextflow.processor.TaskProcessor - [0e/62fb8c] Cached process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML (rack-01-well-C01-roi-004-exp-2_18)
+Dec-03 15:46:03.619 [Actor Thread 21] INFO  nextflow.processor.TaskProcessor - [97/244f09] Cached process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML (rack-01-well-C01-roi-004-exp-2_19)
+Dec-03 15:46:03.662 [Actor Thread 3] INFO  nextflow.processor.TaskProcessor - [06/b39a84] Cached process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML (rack-01-well-C01-roi-004-exp-2_21)
+Dec-03 15:46:03.678 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_7) > jobId: 19799405; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/95/15f0b1fd6391399bb71a233e767c4c
+Dec-03 15:46:03.679 [Task submitter] INFO  nextflow.Session - [95/15f0b1] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_7)
+Dec-03 15:46:03.715 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_8) > jobId: 19799406; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/a9/49c8b815f9e4d1ebaf7a3fdb2dfe13
+Dec-03 15:46:03.716 [Task submitter] INFO  nextflow.Session - [a9/49c8b8] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_8)
+Dec-03 15:46:03.720 [Actor Thread 22] INFO  nextflow.processor.TaskProcessor - [bf/349a56] Cached process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML (rack-01-well-C01-roi-004-exp-2_22)
+Dec-03 15:46:03.765 [Actor Thread 8] INFO  nextflow.processor.TaskProcessor - [1e/b8f57b] Cached process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML (rack-01-well-C01-roi-004-exp-2_23)
+Dec-03 15:46:03.770 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_10) > jobId: 19799407; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/15/258c75a95bd8b99863079af4994ab4
+Dec-03 15:46:03.770 [Task submitter] INFO  nextflow.Session - [15/258c75] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_10)
+Dec-03 15:46:03.872 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_9) > jobId: 19799408; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/b6/01afb602fb2ca56044dbf5e68d4296
+Dec-03 15:46:03.872 [Task submitter] INFO  nextflow.Session - [b6/01afb6] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_9)
+Dec-03 15:46:04.072 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_11) > jobId: 19799409; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/ad/ec7a3a30eef55ae7eb8da1357585dd
+Dec-03 15:46:04.072 [Task submitter] INFO  nextflow.Session - [ad/ec7a3a] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_11)
+Dec-03 15:46:04.082 [Actor Thread 15] INFO  nextflow.processor.TaskProcessor - [ac/bcd2ae] Cached process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML (rack-01-well-C01-roi-004-exp-2_20)
+Dec-03 15:46:04.258 [Actor Thread 8] INFO  nextflow.processor.TaskProcessor - [28/0792f5] Cached process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_XML (rack-01-well-C01-roi-004-exp-2_24)
+Dec-03 15:46:04.274 [Actor Thread 3] DEBUG nextflow.util.HashBuilder - Hash asset file sha-256: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/bin/multi_summary.py
+Dec-03 15:46:04.276 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_12) > jobId: 19799410; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/e0/c6af4126bf22013467ebd4ed717ad6
+Dec-03 15:46:04.276 [Task submitter] INFO  nextflow.Session - [e0/c6af41] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_12)
+Dec-03 15:46:04.306 [Actor Thread 20] DEBUG nextflow.util.HashBuilder - Hash asset file sha-256: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/bin/summary_markersheet.py
+Dec-03 15:46:04.353 [Actor Thread 3] INFO  nextflow.processor.TaskProcessor - [a4/ca5512] Cached process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_MULTI_SUMMARY (multi_xml_summary)
+Dec-03 15:46:04.361 [Actor Thread 23] DEBUG nextflow.file.FileCollector - Deleting file collector temp dir: /tmp/nxf-13640308162838317474
+Dec-03 15:46:04.394 [Actor Thread 3] DEBUG nextflow.container.SingularityCache - Singularity found local store for image=https://depot.galaxyproject.org/singularity/ashlar:1.18.0--pyhdfd78af_0; path=/lustre/nvwulf/scratch/agilgomez/singularity/depot.galaxyproject.org-singularity-ashlar-1.18.0--pyhdfd78af_0.img
+Dec-03 15:46:04.432 [Actor Thread 11] INFO  nextflow.processor.TaskProcessor - [25/5e8853] Cached process > NFCORE_MCMICRO:MCMICRO:ASHLAR (rack-01-well-C01-roi-004-exp-2)
+Dec-03 15:46:04.452 [Actor Thread 22] DEBUG nextflow.container.SingularityCache - Singularity found local store for image=docker://ghcr.io/schapirolabor/background_subtraction:v0.4.1; path=/lustre/nvwulf/scratch/agilgomez/singularity/ghcr.io-schapirolabor-background_subtraction-v0.4.1.img
+Dec-03 15:46:04.491 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_13) > jobId: 19799411; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/a8/e94fc5e1b97472d0901d03ccba34de
+Dec-03 15:46:04.491 [Task submitter] INFO  nextflow.Session - [a8/e94fc5] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_13)
+Dec-03 15:46:04.671 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_15) > jobId: 19799412; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/bd/2fb6207c53ef7f8f18cf07a5919115
+Dec-03 15:46:04.671 [Task submitter] INFO  nextflow.Session - [bd/2fb620] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_15)
+Dec-03 15:46:04.880 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_14) > jobId: 19799413; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/bb/1a64fbefdca8ca6d5c9c62e4c7ef3a
+Dec-03 15:46:04.880 [Task submitter] INFO  nextflow.Session - [bb/1a64fb] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_14)
+Dec-03 15:46:05.069 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_16) > jobId: 19799414; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/93/cb7466ccd348d121e2bdbc37941419
+Dec-03 15:46:05.069 [Task submitter] INFO  nextflow.Session - [93/cb7466] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_16)
+Dec-03 15:46:05.275 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_18) > jobId: 19799415; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/17/1e716d24f44abbcd7c336e9c38df50
+Dec-03 15:46:05.276 [Task submitter] INFO  nextflow.Session - [17/1e716d] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_18)
+Dec-03 15:46:05.471 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_17) > jobId: 19799416; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/89/79fdcce667d8d068034832c5a1cb65
+Dec-03 15:46:05.471 [Task submitter] INFO  nextflow.Session - [89/79fdcc] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_17)
+Dec-03 15:46:05.679 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_19) > jobId: 19799417; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/92/e92ac549182c686171da45a2209867
+Dec-03 15:46:05.679 [Task submitter] INFO  nextflow.Session - [92/e92ac5] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_19)
+Dec-03 15:46:05.871 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_21) > jobId: 19799418; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/34/d8e041b841ff9d9e3f976eadeef420
+Dec-03 15:46:05.871 [Task submitter] INFO  nextflow.Session - [34/d8e041] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_21)
+Dec-03 15:46:06.071 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_20) > jobId: 19799419; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/c6/6c4e79a558a04db2a84d8d7434e913
+Dec-03 15:46:06.071 [Task submitter] INFO  nextflow.Session - [c6/6c4e79] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_20)
+Dec-03 15:46:06.271 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_23) > jobId: 19799420; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/3f/68370dacdf3a9bea4b273c99142eed
+Dec-03 15:46:06.271 [Task submitter] INFO  nextflow.Session - [3f/68370d] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_23)
+Dec-03 15:46:06.470 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_22) > jobId: 19799421; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/39/fc7d27bbc8643295f4667a597cb9d8
+Dec-03 15:46:06.470 [Task submitter] INFO  nextflow.Session - [39/fc7d27] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_22)
+Dec-03 15:46:06.672 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_24) > jobId: 19799422; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/fc/b791f243e2330d7f476a5926aa45bc
+Dec-03 15:46:06.672 [Task submitter] INFO  nextflow.Session - [fc/b791f2] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_24)
+Dec-03 15:46:06.867 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_MARKERSHEET (markers) > jobId: 19799423; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/1d/145d17a74d1d99610921b0f073273e
+Dec-03 15:46:06.868 [Task submitter] INFO  nextflow.Session - [1d/145d17] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_MARKERSHEET (markers)
+Dec-03 15:46:07.076 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:BACKSUB (rack-01-well-C01-roi-004-exp-2) > jobId: 19799424; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/a7/ae2b8ad70e616ae906a772258a9b11
+Dec-03 15:46:07.076 [Task submitter] INFO  nextflow.Session - [a7/ae2b8a] Submitted process > NFCORE_MCMICRO:MCMICRO:BACKSUB (rack-01-well-C01-roi-004-exp-2)
+Dec-03 15:46:12.078 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799399; id: 10; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_1); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/d1/a290a53173f3cf6d2f5572eacfec6a started: 1796330767043; exited: 2026-12-03T20:46:10Z; ]
+Dec-03 15:46:12.079 [Task monitor] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'TaskFinalizer' minSize=10; maxSize=10; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Dec-03 15:46:12.089 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799400; id: 16; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_3); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/a5/08ca45a1c5b47d865a61a0a4d5278a started: 1796330767082; exited: 2026-12-03T20:46:10Z; ]
+Dec-03 15:46:32.083 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799401; id: 15; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_2); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/e9/792ce738e20079756951e2b25afd2a started: 1796330787043; exited: 2026-12-03T20:46:27Z; ]
+Dec-03 15:46:32.170 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799402; id: 19; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_4); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/93/97af4a57a9ed0862b56ed77bfa3c91 started: 1796330787050; exited: 2026-12-03T20:46:27Z; ]
+Dec-03 15:46:37.049 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799403; id: 17; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_5); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/dd/52402e23f355be9aeb740ec9a4abbe started: 1796330792172; exited: 2026-12-03T20:46:32Z; ]
+Dec-03 15:46:37.054 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799404; id: 28; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_6); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/e4/89e0538cc6fab9a2631a0d984a812c started: 1796330792175; exited: 2026-12-03T20:46:32Z; ]
+Dec-03 15:46:42.049 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799405; id: 25; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_7); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/95/15f0b1fd6391399bb71a233e767c4c started: 1796330797056; exited: 2026-12-03T20:46:38Z; ]
+Dec-03 15:46:42.201 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799406; id: 33; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_8); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/a9/49c8b815f9e4d1ebaf7a3fdb2dfe13 started: 1796330797058; exited: 2026-12-03T20:46:38Z; ]
+Dec-03 15:46:47.396 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799407; id: 39; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_10); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/15/258c75a95bd8b99863079af4994ab4 started: 1796330802202; exited: 2026-12-03T20:46:43Z; ]
+Dec-03 15:46:47.405 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799408; id: 43; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_9); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/b6/01afb602fb2ca56044dbf5e68d4296 started: 1796330802204; exited: 2026-12-03T20:46:43Z; ]
+Dec-03 15:47:02.081 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799409; id: 45; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_11); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/ad/ec7a3a30eef55ae7eb8da1357585dd started: 1796330817043; exited: 2026-12-03T20:46:57Z; ]
+Dec-03 15:47:02.325 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799410; id: 47; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_12); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/e0/c6af4126bf22013467ebd4ed717ad6 started: 1796330817046; exited: 2026-12-03T20:46:57Z; ]
+Dec-03 15:47:07.051 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799411; id: 52; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_13); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/a8/e94fc5e1b97472d0901d03ccba34de started: 1796330822328; exited: 2026-12-03T20:47:02Z; ]
+Dec-03 15:47:07.419 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799412; id: 59; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_15); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/bd/2fb6207c53ef7f8f18cf07a5919115 started: 1796330822331; exited: 2026-12-03T20:47:02Z; ]
+Dec-03 15:47:17.051 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799413; id: 63; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_14); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/bb/1a64fbefdca8ca6d5c9c62e4c7ef3a started: 1796330827444; exited: 2026-12-03T20:47:17Z; ]
+Dec-03 15:47:22.047 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799414; id: 65; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_16); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/93/cb7466ccd348d121e2bdbc37941419 started: 1796330827446; exited: 2026-12-03T20:47:17Z; ]
+Dec-03 15:47:27.048 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799415; id: 74; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_18); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/17/1e716d24f44abbcd7c336e9c38df50 started: 1796330842048; exited: 2026-12-03T20:47:22Z; ]
+Dec-03 15:47:27.054 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799416; id: 75; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_17); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/89/79fdcce667d8d068034832c5a1cb65 started: 1796330842051; exited: 2026-12-03T20:47:22Z; ]
+Dec-03 15:47:32.048 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799417; id: 76; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_19); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/92/e92ac549182c686171da45a2209867 started: 1796330847054; exited: 2026-12-03T20:47:27Z; ]
+Dec-03 15:47:32.054 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799418; id: 80; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_21); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/34/d8e041b841ff9d9e3f976eadeef420 started: 1796330847058; exited: 2026-12-03T20:47:27Z; ]
+Dec-03 15:47:37.048 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799419; id: 83; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_20); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/c6/6c4e79a558a04db2a84d8d7434e913 started: 1796330852056; exited: 2026-12-03T20:47:33Z; ]
+Dec-03 15:47:37.059 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799420; id: 90; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_23); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/3f/68370dacdf3a9bea4b273c99142eed started: 1796330852058; exited: 2026-12-03T20:47:33Z; ]
+Dec-03 15:47:52.095 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799421; id: 89; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_22); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/39/fc7d27bbc8643295f4667a597cb9d8 started: 1796330867045; exited: 2026-12-03T20:47:47Z; ]
+Dec-03 15:47:52.189 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799422; id: 91; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_SAMPLESHEET (rack-01-well-C01-roi-004-exp-2_24); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/fc/b791f243e2330d7f476a5926aa45bc started: 1796330867047; exited: 2026-12-03T20:47:47Z; ]
+Dec-03 15:47:52.354 [Actor Thread 22] DEBUG nextflow.util.HashBuilder - Hash asset file sha-256: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/bin/multi_matrix_summary.py
+Dec-03 15:47:52.406 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_MULTI_MATRIX_SUMMARY (matrix_summary) > jobId: 19799425; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/e6/94a6c0eae608fc2fc14f03cf7db270
+Dec-03 15:47:52.406 [Task submitter] INFO  nextflow.Session - [e6/94a6c0] Submitted process > NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_MULTI_MATRIX_SUMMARY (matrix_summary)
+Dec-03 15:47:57.156 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799423; id: 98; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_SUMMARY_MARKERSHEET (markers); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/1d/145d17a74d1d99610921b0f073273e started: 1796330872191; exited: 2026-12-03T20:47:53Z; ]
+Dec-03 15:48:02.052 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799425; id: 101; name: NFCORE_MCMICRO:MCMICRO:PRELUDE:PRELUDE_MULTI_MATRIX_SUMMARY (matrix_summary); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/e6/94a6c0eae608fc2fc14f03cf7db270 started: 1796330877158; exited: 2026-12-03T20:47:59Z; ]
+Dec-03 15:49:12.053 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799424; id: 100; name: NFCORE_MCMICRO:MCMICRO:BACKSUB (rack-01-well-C01-roi-004-exp-2); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/a7/ae2b8ad70e616ae906a772258a9b11 started: 1796330872194; exited: 2026-12-03T20:49:09Z; ]
+Dec-03 15:49:12.122 [Actor Thread 34] INFO  nextflow.container.SingularityCache - Pulling Singularity image docker://docker.io/labsyspharm/mccellpose:1.0.3 [cache /lustre/nvwulf/scratch/agilgomez/singularity/docker.io-labsyspharm-mccellpose-1.0.3.img]
+Dec-03 15:51:02.275 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > No more task to compute -- The following nodes are still active:
+[process] NFCORE_MCMICRO:MCMICRO:MCCELLPOSE
+  status=ACTIVE
+  port 0: (queue) closed; channel: -
+  port 1: (cntrl) -     ; channel: $
+
+[process] NFCORE_MCMICRO:MCMICRO:MCQUANT
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (queue) OPEN  ; channel: -
+  port 2: (queue) OPEN  ; channel: -
+  port 3: (cntrl) -     ; channel: $
+
+[process] NFCORE_MCMICRO:MCMICRO:MULTIQC
+  status=ACTIVE
+  port 0: (value) OPEN  ; channel: multiqc_files
+  port 1: (value) bound ; channel: multiqc_config
+  port 2: (value) bound ; channel: extra_multiqc_config
+  port 3: (value) bound ; channel: multiqc_logo
+  port 4: (value) bound ; channel: replace_names
+  port 5: (value) bound ; channel: sample_names
+  port 6: (cntrl) -     ; channel: $
+
+Dec-03 15:51:07.059 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor slurm > No more task to compute -- The following nodes are still active:
+[process] NFCORE_MCMICRO:MCMICRO:MCCELLPOSE
+  status=ACTIVE
+  port 0: (queue) closed; channel: -
+  port 1: (cntrl) -     ; channel: $
+
+[process] NFCORE_MCMICRO:MCMICRO:MCQUANT
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (queue) OPEN  ; channel: -
+  port 2: (queue) OPEN  ; channel: -
+  port 3: (cntrl) -     ; channel: $
+
+[process] NFCORE_MCMICRO:MCMICRO:MULTIQC
+  status=ACTIVE
+  port 0: (value) OPEN  ; channel: multiqc_files
+  port 1: (value) bound ; channel: multiqc_config
+  port 2: (value) bound ; channel: extra_multiqc_config
+  port 3: (value) bound ; channel: multiqc_logo
+  port 4: (value) bound ; channel: replace_names
+  port 5: (value) bound ; channel: sample_names
+  port 6: (cntrl) -     ; channel: $
+
+Dec-03 15:55:30.334 [Actor Thread 34] DEBUG nextflow.container.SingularityCache - Singularity pull complete image=docker://docker.io/labsyspharm/mccellpose:1.0.3 path=/lustre/nvwulf/scratch/agilgomez/singularity/docker.io-labsyspharm-mccellpose-1.0.3.img
+Dec-03 15:55:30.411 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:MCCELLPOSE (rack-01-well-C01-roi-004-exp-2) > jobId: 19799430; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/a2/b80c80e799607e164b0f55aef9574e
+Dec-03 15:55:30.411 [Task submitter] INFO  nextflow.Session - [a2/b80c80] Submitted process > NFCORE_MCMICRO:MCMICRO:MCCELLPOSE (rack-01-well-C01-roi-004-exp-2)
+Dec-03 15:56:02.297 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > No more task to compute -- The following nodes are still active:
+[process] NFCORE_MCMICRO:MCMICRO:MCQUANT
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (queue) OPEN  ; channel: -
+  port 2: (queue) OPEN  ; channel: -
+  port 3: (cntrl) -     ; channel: $
+
+[process] NFCORE_MCMICRO:MCMICRO:MULTIQC
+  status=ACTIVE
+  port 0: (value) OPEN  ; channel: multiqc_files
+  port 1: (value) bound ; channel: multiqc_config
+  port 2: (value) bound ; channel: extra_multiqc_config
+  port 3: (value) bound ; channel: multiqc_logo
+  port 4: (value) bound ; channel: replace_names
+  port 5: (value) bound ; channel: sample_names
+  port 6: (cntrl) -     ; channel: $
+
+Dec-03 15:56:07.109 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor slurm > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[jobId: 19799430; id: 104; name: NFCORE_MCMICRO:MCMICRO:MCCELLPOSE (rack-01-well-C01-roi-004-exp-2); status: RUNNING; exit: -; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/a2/b80c80e799607e164b0f55aef9574e started: 1796331332124; exited: -; ]
+Dec-03 16:01:02.339 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > No more task to compute -- The following nodes are still active:
+[process] NFCORE_MCMICRO:MCMICRO:MCQUANT
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (queue) OPEN  ; channel: -
+  port 2: (queue) OPEN  ; channel: -
+  port 3: (cntrl) -     ; channel: $
+
+[process] NFCORE_MCMICRO:MCMICRO:MULTIQC
+  status=ACTIVE
+  port 0: (value) OPEN  ; channel: multiqc_files
+  port 1: (value) bound ; channel: multiqc_config
+  port 2: (value) bound ; channel: extra_multiqc_config
+  port 3: (value) bound ; channel: multiqc_logo
+  port 4: (value) bound ; channel: replace_names
+  port 5: (value) bound ; channel: sample_names
+  port 6: (cntrl) -     ; channel: $
+
+Dec-03 16:01:07.118 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor slurm > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[jobId: 19799430; id: 104; name: NFCORE_MCMICRO:MCMICRO:MCCELLPOSE (rack-01-well-C01-roi-004-exp-2); status: RUNNING; exit: -; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/a2/b80c80e799607e164b0f55aef9574e started: 1796331332124; exited: -; ]
+Dec-03 16:06:02.375 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > No more task to compute -- The following nodes are still active:
+[process] NFCORE_MCMICRO:MCMICRO:MCQUANT
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (queue) OPEN  ; channel: -
+  port 2: (queue) OPEN  ; channel: -
+  port 3: (cntrl) -     ; channel: $
+
+[process] NFCORE_MCMICRO:MCMICRO:MULTIQC
+  status=ACTIVE
+  port 0: (value) OPEN  ; channel: multiqc_files
+  port 1: (value) bound ; channel: multiqc_config
+  port 2: (value) bound ; channel: extra_multiqc_config
+  port 3: (value) bound ; channel: multiqc_logo
+  port 4: (value) bound ; channel: replace_names
+  port 5: (value) bound ; channel: sample_names
+  port 6: (cntrl) -     ; channel: $
+
+Dec-03 16:06:07.127 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor slurm > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[jobId: 19799430; id: 104; name: NFCORE_MCMICRO:MCMICRO:MCCELLPOSE (rack-01-well-C01-roi-004-exp-2); status: RUNNING; exit: -; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/a2/b80c80e799607e164b0f55aef9574e started: 1796331332124; exited: -; ]
+Dec-03 16:11:02.389 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > No more task to compute -- The following nodes are still active:
+[process] NFCORE_MCMICRO:MCMICRO:MCQUANT
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (queue) OPEN  ; channel: -
+  port 2: (queue) OPEN  ; channel: -
+  port 3: (cntrl) -     ; channel: $
+
+[process] NFCORE_MCMICRO:MCMICRO:MULTIQC
+  status=ACTIVE
+  port 0: (value) OPEN  ; channel: multiqc_files
+  port 1: (value) bound ; channel: multiqc_config
+  port 2: (value) bound ; channel: extra_multiqc_config
+  port 3: (value) bound ; channel: multiqc_logo
+  port 4: (value) bound ; channel: replace_names
+  port 5: (value) bound ; channel: sample_names
+  port 6: (cntrl) -     ; channel: $
+
+Dec-03 16:11:07.137 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor slurm > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[jobId: 19799430; id: 104; name: NFCORE_MCMICRO:MCMICRO:MCCELLPOSE (rack-01-well-C01-roi-004-exp-2); status: RUNNING; exit: -; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/a2/b80c80e799607e164b0f55aef9574e started: 1796331332124; exited: -; ]
+Dec-03 16:14:07.149 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799430; id: 104; name: NFCORE_MCMICRO:MCMICRO:MCCELLPOSE (rack-01-well-C01-roi-004-exp-2); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/a2/b80c80e799607e164b0f55aef9574e started: 1796331332124; exited: 2026-12-03T21:14:02Z; ]
+Dec-03 16:14:07.194 [Actor Thread 37] INFO  nextflow.container.SingularityCache - Pulling Singularity image docker://quay.io/nf-core/quantification:1.5.4 [cache /lustre/nvwulf/scratch/agilgomez/singularity/quay.io-nf-core-quantification-1.5.4.img]
+Dec-03 16:15:50.197 [Actor Thread 37] DEBUG nextflow.container.SingularityCache - Singularity pull complete image=docker://quay.io/nf-core/quantification:1.5.4 path=/lustre/nvwulf/scratch/agilgomez/singularity/quay.io-nf-core-quantification-1.5.4.img
+Dec-03 16:15:50.410 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:MCQUANT (rack-01-well-C01-roi-004-exp-2) > jobId: 19799477; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/69/6bbdafbaf909d29eb81505332baf6f
+Dec-03 16:15:50.410 [Task submitter] INFO  nextflow.Session - [69/6bbdaf] Submitted process > NFCORE_MCMICRO:MCMICRO:MCQUANT (rack-01-well-C01-roi-004-exp-2)
+Dec-03 16:16:02.407 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > No more task to compute -- The following nodes are still active:
+[process] NFCORE_MCMICRO:MCMICRO:MULTIQC
+  status=ACTIVE
+  port 0: (value) OPEN  ; channel: multiqc_files
+  port 1: (value) bound ; channel: multiqc_config
+  port 2: (value) bound ; channel: extra_multiqc_config
+  port 3: (value) bound ; channel: multiqc_logo
+  port 4: (value) bound ; channel: replace_names
+  port 5: (value) bound ; channel: sample_names
+  port 6: (cntrl) -     ; channel: $
+
+Dec-03 16:16:07.153 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor slurm > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[jobId: 19799477; id: 105; name: NFCORE_MCMICRO:MCMICRO:MCQUANT (rack-01-well-C01-roi-004-exp-2); status: SUBMITTED; exit: -; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/69/6bbdafbaf909d29eb81505332baf6f started: -; exited: -; ]
+Dec-03 16:16:52.162 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799477; id: 105; name: NFCORE_MCMICRO:MCMICRO:MCQUANT (rack-01-well-C01-roi-004-exp-2); status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/69/6bbdafbaf909d29eb81505332baf6f started: 1796332582156; exited: 2026-12-03T21:16:49Z; ]
+Dec-03 16:16:52.302 [Actor Thread 39] DEBUG nextflow.sort.BigSort - Sort completed -- entries: 11; slices: 1; internal sort time: 0.003 s; external sort time: 0.0 s; total time: 0.003 s
+Dec-03 16:16:52.311 [Actor Thread 39] DEBUG nextflow.file.FileCollector - >> temp file exists? false
+Dec-03 16:16:52.312 [Actor Thread 39] DEBUG nextflow.file.FileCollector - Missed collect-file cache -- cause: java.nio.file.NoSuchFileException: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/collect-file/35703dabed8b1c785b1b4d2c988ec6ea
+Dec-03 16:16:52.320 [Actor Thread 39] DEBUG nextflow.file.FileCollector - Saved collect-files list to: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/collect-file/35703dabed8b1c785b1b4d2c988ec6ea
+Dec-03 16:16:52.322 [Actor Thread 39] DEBUG nextflow.file.FileCollector - Deleting file collector temp dir: /tmp/nxf-8707985832821737735
+Dec-03 16:16:52.333 [Actor Thread 39] DEBUG nextflow.container.SingularityCache - Singularity found local store for image=https://community-cr-prod.seqera.io/docker/registry/v2/blobs/sha256/8c/8c6c120d559d7ee04c7442b61ad7cf5a9e8970be5feefb37d68eeaa60c1034eb/data; path=/lustre/nvwulf/scratch/agilgomez/singularity/community-cr-prod.seqera.io-docker-registry-v2-blobs-sha256-8c-8c6c120d559d7ee04c7442b61ad7cf5a9e8970be5feefb37d68eeaa60c1034eb-data.img
+Dec-03 16:16:52.338 [Actor Thread 36] DEBUG nextflow.util.HashBuilder - Hash asset file sha-256: /lustre/nvwulf/home/agilgomez/.nextflow/assets/nf-core/mcmicro/assets/multiqc_config.yml
+Dec-03 16:16:52.379 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [SLURM] submitted process NFCORE_MCMICRO:MCMICRO:MULTIQC > jobId: 19799478; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/6c/87c1e9fa13a2bb99d2ac2fd9e72be8
+Dec-03 16:16:52.380 [Task submitter] INFO  nextflow.Session - [6c/87c1e9] Submitted process > NFCORE_MCMICRO:MCMICRO:MULTIQC
+Dec-03 16:17:42.165 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 19799478; id: 106; name: NFCORE_MCMICRO:MCMICRO:MULTIQC; status: COMPLETED; exit: 0; error: -; workDir: /lustre/nvwulf/projects/GenomicsCore-nvwulf/agilgomez/MACSIMA_MCMICRO/workshop/tonsils_exp1r/4_ROI4/rack-01-well-C01-roi-004-exp-2/work_nfcore/6c/87c1e9fa13a2bb99d2ac2fd9e72be8 started: 1796332642156; exited: 2026-12-03T21:17:39Z; ]
+Dec-03 16:17:42.208 [main] DEBUG nextflow.Session - Session await > all processes finished
+Dec-03 16:17:42.294 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: local) - terminating tasks monitor poll loop
+Dec-03 16:17:47.155 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: slurm) - terminating tasks monitor poll loop
+Dec-03 16:17:47.156 [main] DEBUG nextflow.Session - Session await > all barriers passed
+Dec-03 16:17:47.160 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'TaskFinalizer' shutdown completed (hard=false)
+Dec-03 16:17:47.161 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'PublishDir' shutdown completed (hard=false)
+Dec-03 16:17:47.165 [main] INFO  nextflow.Nextflow - -[0;35m[nf-core/mcmicro][0;32m Pipeline completed successfully[0m-
+Dec-03 16:17:47.172 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=30; failedCount=0; ignoredCount=0; cachedCount=74; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=40m 15s; failedDuration=0ms; cachedDuration=7m 3s;loadCpus=0; loadMemory=0; peakRunning=4; peakCpus=4; peakMemory=24 GB; ]
+Dec-03 16:17:47.291 [main] DEBUG nextflow.trace.ReportObserver - Workflow completed -- rendering execution report
+Dec-03 16:17:47.806 [main] DEBUG nextflow.trace.TimelineObserver - Workflow completed -- rendering execution timeline
+Dec-03 16:17:47.856 [main] DEBUG nextflow.trace.TraceFileObserver - Workflow completed -- saving trace file
+Dec-03 16:17:49.120 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
+Dec-03 16:17:49.160 [main] INFO  org.pf4j.AbstractPluginManager - Stop plugin 'nf-schema@2.5.1'
+Dec-03 16:17:49.161 [main] DEBUG nextflow.plugin.BasePlugin - Plugin stopped nf-schema
+Dec-03 16:17:49.161 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'FileTransfer' shutdown completed (hard=false)
+Dec-03 16:17:49.162 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye
