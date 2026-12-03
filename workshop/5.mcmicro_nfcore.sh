@@ -376,4 +376,5 @@ nextflow_args=(
 )
 
 printf 'Launching nf-core/mcmicro 2.0.0 (backsub=%s) for sample %s\n' "$backsub" "$sample_name"
+cd "$sample_dir"
 nextflow "${nextflow_args[@]}"

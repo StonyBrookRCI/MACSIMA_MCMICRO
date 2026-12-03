@@ -212,7 +212,9 @@ sbatch --array=1-"$sample_count" 5.mcmicro_nfcore.sh \
 By default, each ROI writes to its own `nfcore/` and `work_nfcore/` directories
 beside the staged sample. With `--samples`, optional `--outdir DIR` and
 `--work-dir DIR` values are treated as base directories; the wrapper creates a
-subdirectory for each sample to keep array tasks separate.
+subdirectory for each sample to keep array tasks separate. Each task also runs
+Nextflow from its own sample directory, keeping the Nextflow session cache
+separate and avoiding lock conflicts between array tasks.
 
 The wrapper:
 
